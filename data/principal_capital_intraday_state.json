@@ -71,20 +71,20 @@
       "session": "pm",
       "selected_snapshot_id": "ea6187b4a3a84c90ab0e3cc210783189",
       "finalizer_due_at": "2026-12-14T15:05:00+08:00",
-      "queued_at": "2026-12-14T15:01:17.133070+08:00",
-      "started_at": "2026-12-14T15:01:17.133070+08:00",
+      "queued_at": "2026-12-14T23:25:33.243916+08:00",
+      "started_at": "2026-12-14T23:25:33.243916+08:00",
       "completed_at": null,
       "attempt_count": 0,
-      "dispatch_count": 1,
+      "dispatch_count": 2,
       "max_attempts": 3,
-      "next_retry_at": "2026-12-14T15:02:17.133070+08:00",
+      "next_retry_at": "2026-12-14T23:26:33.243916+08:00",
       "last_error_code": "SNAPSHOT_NOT_READY",
       "last_error_message": "SNAPSHOT_NOT_READY",
-      "last_error_at": "2026-12-14T15:01:17.133070+08:00",
+      "last_error_at": "2026-12-14T23:25:33.243916+08:00",
       "skip_reason": null,
-      "trigger_source": "scheduler",
-      "worker_id": "49215630277:1:scan",
-      "run_id": "e699fab8e1fe45758ba9450d97dbcb63",
+      "trigger_source": "reconciler",
+      "worker_id": "49321280842:1:reconcile",
+      "run_id": "b8dd47c484f244bbbf73d09409457ebe",
       "history": [
         {
           "from": "not_attempted",
@@ -108,6 +108,30 @@
           "at": "2026-12-14T15:01:17.133070+08:00",
           "reason": "SNAPSHOT_NOT_READY",
           "worker_id": "49215630277:1:scan",
+          "error": "SNAPSHOT_NOT_READY"
+        },
+        {
+          "from": "retry_wait",
+          "to": "queued",
+          "at": "2026-12-14T23:25:33.243916+08:00",
+          "reason": "reconciler",
+          "worker_id": null,
+          "error": null
+        },
+        {
+          "from": "queued",
+          "to": "running",
+          "at": "2026-12-14T23:25:33.243916+08:00",
+          "reason": null,
+          "worker_id": "49321280842:1:reconcile",
+          "error": null
+        },
+        {
+          "from": "running",
+          "to": "retry_wait",
+          "at": "2026-12-14T23:25:33.243916+08:00",
+          "reason": "SNAPSHOT_NOT_READY",
+          "worker_id": "49321280842:1:reconcile",
           "error": "SNAPSHOT_NOT_READY"
         }
       ],
