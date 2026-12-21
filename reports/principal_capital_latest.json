@@ -1,28 +1,28 @@
 {
   "schema_version": 2,
-  "status": "completed",
-  "reason": "",
+  "status": "degraded",
+  "reason": "degraded_quality",
   "trade_date": "2026-12-21",
   "session": "pm",
-  "round_valid": true,
-  "sentinel_label": null,
+  "round_valid": false,
+  "sentinel_label": "14:30",
   "latencies": {
-    "truth_ms": 35846,
-    "bulk_ms": 3030,
-    "processing_ms": 45
+    "truth_ms": 46304,
+    "bulk_ms": 3975,
+    "processing_ms": 44
   },
-  "batch_id": "28e72e95d39f4e62a38998c1896c8669",
+  "batch_id": "bba7336acec04705addcdce592af78c5",
   "owner_id": "50731413108:1:scan",
   "execution_mode": "official",
   "pipeline_mode": "strict",
   "requested_pipeline_mode": "strict",
-  "now": "2026-12-21T14:26:56.376504+08:00",
+  "now": "2026-12-21T14:32:38.585183+08:00",
   "deadline_met": true,
   "quality": {
-    "status": "provisional",
-    "notify_eligible": true,
+    "status": "degraded",
+    "notify_eligible": false,
     "degraded_reasons": [
-      "fund_source_time_unavailable"
+      "incomplete_coverage"
     ]
   },
   "universe": {
@@ -2421,8 +2421,8 @@
     "rows": 5928,
     "main_board_rows": 2373,
     "admitted": false,
-    "candidate_count": 828,
-    "latency_ms": 2957,
+    "candidate_count": 827,
+    "latency_ms": 3901,
     "validation": {
       "valid": true,
       "universe_count": 2373,
@@ -6291,328 +6291,346 @@
     },
     "error": null,
     "audit_codes": [
-      "002657",
-      "000818",
-      "000995",
-      "002611",
-      "002849",
-      "000892",
-      "002978",
-      "600241",
-      "002558",
-      "600925",
-      "600771",
-      "601579",
-      "600879",
-      "002949",
-      "002531",
-      "603501",
-      "600379",
-      "603815",
-      "002725",
-      "002845",
-      "605155",
-      "002150",
-      "002145",
-      "605005",
-      "603102",
-      "600763",
-      "002858",
-      "600984",
-      "001212",
-      "000552",
-      "600486",
-      "600782",
-      "600692",
-      "603118",
-      "000975",
-      "600794",
-      "600163",
-      "002895",
-      "002863",
-      "603558",
-      "603881",
-      "603983",
-      "001280",
-      "002027",
-      "002670",
-      "600694",
-      "002104",
-      "000158",
-      "003039",
-      "600120",
-      "002956",
-      "603608",
-      "600737",
-      "601222",
-      "603408",
-      "002134",
-      "600151",
-      "001306",
-      "002249",
-      "002240",
-      "605555",
-      "600280",
-      "600751",
-      "002966",
-      "601881",
-      "002245",
-      "600228",
-      "603843",
-      "002514",
-      "002233",
-      "600862",
-      "600869",
-      "600487",
-      "600409",
-      "002393",
-      "002756",
-      "002030",
-      "600369",
-      "603669",
-      "000705",
-      "002599",
-      "002520",
-      "000903",
-      "001359",
-      "603960",
-      "000668",
-      "002090",
-      "002082",
-      "002568",
-      "603211",
-      "603396",
-      "600305",
-      "603489",
-      "002490",
-      "603799",
-      "002575",
-      "603988",
-      "603332",
-      "002833",
-      "002378",
-      "603097",
-      "600585",
-      "002388",
-      "601033",
-      "603065",
-      "002653",
-      "603637",
-      "600152",
-      "605333",
-      "600017",
-      "002111",
-      "601918",
-      "600703",
-      "603176",
-      "600966",
-      "002228",
-      "002181",
-      "002327",
-      "002545",
-      "000670",
-      "600363",
-      "600745",
-      "002862",
-      "603922",
-      "603682",
-      "002062",
-      "603730",
-      "603279",
-      "002989",
-      "002982",
-      "002825",
-      "002522",
-      "603029",
-      "002494",
-      "600022",
-      "002646",
-      "000030",
-      "000863",
-      "002337",
-      "603018",
-      "605222",
-      "002728",
-      "002929",
-      "002541",
-      "000955",
-      "002351",
-      "000533",
-      "000798",
-      "002889",
-      "600963",
-      "001218",
-      "002408",
-      "002110",
-      "605365",
-      "601801",
-      "600551",
-      "600117",
-      "000408",
-      "002817",
-      "002580",
-      "002345",
-      "600675",
-      "002946",
-      "000927",
-      "600535",
-      "002350",
-      "000509",
-      "002787",
-      "600138",
-      "001286",
-      "002780",
-      "600876",
-      "600930",
-      "600058",
-      "601330",
-      "605286",
-      "002253",
-      "000554",
-      "002202",
-      "000042",
-      "600265",
-      "002745",
-      "600702",
-      "002700",
-      "600428",
-      "000655",
-      "002562",
-      "600509",
-      "603611",
-      "002167",
-      "000420",
-      "002295",
-      "601778",
-      "601187",
-      "001367",
-      "605318",
-      "002730",
-      "002613",
-      "002799",
-      "600545",
-      "603353",
-      "601838",
-      "002014",
-      "000657",
-      "000821",
-      "601890",
-      "002688",
-      "605167",
-      "603163",
-      "601127",
-      "601882",
-      "600475",
-      "600310",
-      "002902",
-      "600651",
-      "600690",
-      "002633",
-      "600000",
-      "002563",
-      "001399",
-      "003000",
-      "002852",
-      "600561",
-      "002314",
-      "003036",
-      "600821",
-      "001211",
-      "001277",
-      "002187",
-      "603768",
-      "002682",
-      "003028",
-      "600480",
-      "600760",
-      "600477",
-      "601798",
-      "000815",
-      "603809",
-      "002236",
-      "002533",
-      "002128",
-      "600104",
-      "002741",
-      "002348",
-      "002034",
-      "600461",
-      "601515",
-      "001380",
-      "600222",
-      "600015",
-      "000516",
-      "603418",
-      "600516",
-      "002887",
-      "000631",
-      "002703",
-      "000953",
-      "002285",
-      "603863",
-      "600605",
-      "000633",
-      "002489",
-      "000802",
-      "001313",
-      "002101",
-      "605158",
-      "601375",
-      "603137",
-      "002232",
-      "601992",
-      "600169",
-      "002471",
-      "600793",
-      "603026",
-      "603778",
-      "002829",
-      "000425",
-      "600993",
-      "603182",
-      "603062",
-      "603275",
-      "603020",
-      "600071",
-      "000417",
-      "601816",
-      "600320",
-      "002698",
-      "600908",
-      "600892",
-      "603122",
-      "600335",
-      "603121",
-      "002961",
-      "601099",
-      "603183",
-      "601658",
-      "002063",
-      "000619",
-      "603043",
-      "002218"
+      "002218",
+      "002215",
+      "000402",
+      "603001",
+      "002696",
+      "603518",
+      "601156",
+      "600691",
+      "600177",
+      "001391",
+      "002587",
+      "601177",
+      "600153",
+      "603839",
+      "002643",
+      "002092",
+      "603099",
+      "002909",
+      "002992",
+      "002304",
+      "603918",
+      "002059",
+      "600726",
+      "603198",
+      "601928",
+      "600533",
+      "000507",
+      "001289",
+      "002635",
+      "002467",
+      "002374",
+      "000603",
+      "603105",
+      "601800",
+      "600653",
+      "003020",
+      "600368",
+      "603321",
+      "600060",
+      "603629",
+      "002722",
+      "603286",
+      "600232",
+      "002930",
+      "600609",
+      "600452",
+      "603688",
+      "002412",
+      "002681",
+      "600587",
+      "002768",
+      "000012",
+      "002984",
+      "600777",
+      "600961",
+      "600835",
+      "000156",
+      "601091",
+      "002328",
+      "002484",
+      "603296",
+      "600919",
+      "601225",
+      "601669",
+      "600538",
+      "002649",
+      "002734",
+      "002802",
+      "000707",
+      "603322",
+      "600815",
+      "600036",
+      "603507",
+      "001201",
+      "603158",
+      "002468",
+      "000537",
+      "603399",
+      "002608",
+      "603927",
+      "600456",
+      "603067",
+      "002081",
+      "603667",
+      "002609",
+      "002454",
+      "000504",
+      "600997",
+      "000801",
+      "601988",
+      "600976",
+      "002083",
+      "605089",
+      "002321",
+      "000786",
+      "600557",
+      "600221",
+      "600633",
+      "600386",
+      "000819",
+      "001322",
+      "603283",
+      "605268",
+      "002479",
+      "000893",
+      "002303",
+      "000973",
+      "600753",
+      "600130",
+      "000899",
+      "600172",
+      "002855",
+      "601599",
+      "002283",
+      "600798",
+      "600622",
+      "002057",
+      "001388",
+      "000860",
+      "603358",
+      "603260",
+      "603680",
+      "600418",
+      "000811",
+      "002373",
+      "600774",
+      "000788",
+      "000423",
+      "002234",
+      "002485",
+      "600883",
+      "600510",
+      "000886",
+      "002309",
+      "600307",
+      "600790",
+      "600746",
+      "603402",
+      "600483",
+      "600843",
+      "002689",
+      "601118",
+      "603052",
+      "600210",
+      "600029",
+      "002616",
+      "000572",
+      "002340",
+      "600367",
+      "600569",
+      "002033",
+      "002067",
+      "002519",
+      "603208",
+      "605090",
+      "001317",
+      "003023",
+      "000159",
+      "600479",
+      "002271",
+      "601001",
+      "600718",
+      "002785",
+      "002683",
+      "600116",
+      "601869",
+      "605166",
+      "002346",
+      "002667",
+      "003008",
+      "603261",
+      "000639",
+      "002355",
+      "603909",
+      "600959",
+      "000157",
+      "002571",
+      "002900",
+      "001279",
+      "002626",
+      "002674",
+      "002100",
+      "603284",
+      "002331",
+      "002627",
+      "002654",
+      "601121",
+      "600975",
+      "603131",
+      "600755",
+      "600188",
+      "600197",
+      "603166",
+      "002199",
+      "603033",
+      "002106",
+      "601567",
+      "603871",
+      "001216",
+      "600655",
+      "001221",
+      "002892",
+      "603315",
+      "603281",
+      "605066",
+      "605258",
+      "002836",
+      "600239",
+      "601186",
+      "002406",
+      "605218",
+      "603290",
+      "601619",
+      "603042",
+      "002225",
+      "002666",
+      "000570",
+      "601218",
+      "600663",
+      "600189",
+      "601333",
+      "601328",
+      "002971",
+      "002392",
+      "000862",
+      "603630",
+      "002361",
+      "600348",
+      "600020",
+      "000421",
+      "001389",
+      "002273",
+      "600023",
+      "605006",
+      "002114",
+      "002462",
+      "603393",
+      "002496",
+      "003001",
+      "002010",
+      "000608",
+      "600956",
+      "002252",
+      "002705",
+      "600149",
+      "603429",
+      "600853",
+      "000889",
+      "601216",
+      "605599",
+      "600171",
+      "002797",
+      "605378",
+      "603199",
+      "600498",
+      "603698",
+      "603076",
+      "603655",
+      "600523",
+      "605589",
+      "600979",
+      "600525",
+      "000875",
+      "601717",
+      "600055",
+      "603216",
+      "000518",
+      "000839",
+      "002555",
+      "002510",
+      "603919",
+      "002786",
+      "601789",
+      "002480",
+      "600262",
+      "002222",
+      "600426",
+      "603273",
+      "002628",
+      "000557",
+      "600039",
+      "002418",
+      "002679",
+      "603136",
+      "600455",
+      "603722",
+      "600259",
+      "000890",
+      "603638",
+      "000951",
+      "603836",
+      "603937",
+      "002769",
+      "600158",
+      "603703",
+      "000100",
+      "002896",
+      "603856",
+      "000032",
+      "000895"
     ]
   },
   "refine": {
-    "status": "complete",
+    "status": "partial",
     "requested_count": 2373,
-    "received_count": 2373,
-    "missing_codes": [],
-    "missing_count": 0,
-    "coverage_ratio": 1.0,
-    "latency_ms": 38876,
-    "invalid_rows": 0,
-    "rejected_rows": {}
+    "received_count": 2365,
+    "missing_codes": [
+      "001306",
+      "002287",
+      "002377",
+      "002490",
+      "002892",
+      "003032",
+      "603069",
+      "605118"
+    ],
+    "missing_count": 8,
+    "coverage_ratio": 0.996629,
+    "latency_ms": 50279,
+    "invalid_rows": 8,
+    "rejected_rows": {
+      "603069": "ReadTimeout",
+      "003032": "ReadTimeout",
+      "605118": "ReadTimeout",
+      "001306": "ReadTimeout",
+      "002892": "ReadTimeout",
+      "002377": "ReadTimeout",
+      "002287": "ReadTimeout",
+      "002490": "ReadTimeout"
+    }
   },
   "audit": {
     "kind": "shadow_truth",
-    "truth_buy_count": 24,
-    "truth_sell_count": 12,
+    "truth_buy_count": 22,
+    "truth_sell_count": 11,
     "false_negative_buy": [],
     "false_negative_sell": [],
     "false_positive_buy": [],
     "false_positive_sell": [],
-    "valid_for_admission": true
+    "valid_for_admission": false
   },
   "thresholds": {
     "buy": 50.0,
@@ -6622,12 +6640,12 @@
     "active_source": "sina_full",
     "is_stale": false,
     "codes_stale_date": null,
-    "invalid_rows": 0,
+    "invalid_rows": 8,
     "universe_verified": true
   },
-  "scanned": 2373,
-  "buy_candidates": 24,
-  "sell_candidates": 12,
+  "scanned": 2365,
+  "buy_candidates": 22,
+  "sell_candidates": 11,
   "buy_fresh_count": 0,
   "sell_fresh_count": 0,
   "email_sent": false,
@@ -6640,21 +6658,21 @@
       "name": "中交发展",
       "price": 3.98,
       "change_pct": 9.9447,
-      "total_amount": 55484189.32,
-      "main_net_inflow": 28982103.32,
-      "main_inflow_ratio": 52.2349,
-      "super_net": 18179617.32,
-      "big_net": 10802486.0,
-      "mid_net": 8422689.0,
-      "small_net": 7259013.0,
+      "total_amount": 59856219.32,
+      "main_net_inflow": 32577635.32,
+      "main_inflow_ratio": 54.4265,
+      "super_net": 20831093.32,
+      "big_net": 11746542.0,
+      "mid_net": 8830241.0,
+      "small_net": 7627959.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6673,10 +6691,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6684,21 +6702,21 @@
       "name": "国光电器",
       "price": 14.81,
       "change_pct": 10.0297,
-      "total_amount": 2649791112.62,
-      "main_net_inflow": 1873428355.65,
-      "main_inflow_ratio": 70.701,
-      "super_net": 1700648335.32,
-      "big_net": 172780020.33,
-      "mid_net": 75040329.89,
-      "small_net": 27136481.48,
+      "total_amount": 2666542703.62,
+      "main_net_inflow": 1885366696.65,
+      "main_inflow_ratio": 70.7045,
+      "super_net": 1705763709.32,
+      "big_net": 179602987.33,
+      "mid_net": 78356288.89,
+      "small_net": 28633772.48,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 92.3357,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6706,21 +6724,21 @@
       "name": "利欧股份",
       "price": 4.35,
       "change_pct": 10.1266,
-      "total_amount": 2013156883.22,
-      "main_net_inflow": 1038604969.01,
-      "main_inflow_ratio": 51.5909,
-      "super_net": 871044474.49,
-      "big_net": 167560494.52,
-      "mid_net": 80466296.25,
-      "small_net": 16350251.92,
+      "total_amount": 2031165013.22,
+      "main_net_inflow": 1048118419.01,
+      "main_inflow_ratio": 51.6018,
+      "super_net": 875431014.49,
+      "big_net": 172687404.52,
+      "mid_net": 86643296.25,
+      "small_net": 18667931.92,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 2,
-        "inc_ratio_5m": 15.4716,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6739,10 +6757,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6750,35 +6768,13 @@
       "name": "通鼎互联",
       "price": 14.05,
       "change_pct": 10.0235,
-      "total_amount": 950900005.71,
+      "total_amount": 952230540.71,
       "main_net_inflow": 639824276.44,
-      "main_inflow_ratio": 67.2862,
+      "main_inflow_ratio": 67.1922,
       "super_net": 503620718.04,
       "big_net": 136203558.4,
-      "mid_net": 59530793.45,
-      "small_net": 27929509.5,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "002903",
-      "name": "宇环数控",
-      "price": 21.26,
-      "change_pct": 9.9845,
-      "total_amount": 234278884.0,
-      "main_net_inflow": 122364899.0,
-      "main_inflow_ratio": 52.2304,
-      "super_net": 69729524.0,
-      "big_net": 52635375.0,
-      "mid_net": 21722956.0,
-      "small_net": 7991437.0,
+      "mid_net": 59948078.45,
+      "small_net": 28842759.5,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -6786,7 +6782,29 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "002903",
+      "name": "宇环数控",
+      "price": 21.26,
+      "change_pct": 9.9845,
+      "total_amount": 234923062.0,
+      "main_net_inflow": 122896399.0,
+      "main_inflow_ratio": 52.3135,
+      "super_net": 69729524.0,
+      "big_net": 53166875.0,
+      "mid_net": 21722956.0,
+      "small_net": 8104115.0,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6805,10 +6823,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6816,21 +6834,21 @@
       "name": "中国软件",
       "price": 31.57,
       "change_pct": 10.0,
-      "total_amount": 664620539.07,
-      "main_net_inflow": 369734115.03,
-      "main_inflow_ratio": 55.6309,
+      "total_amount": 665854926.07,
+      "main_net_inflow": 370681215.03,
+      "main_inflow_ratio": 55.67,
       "super_net": 329766122.3,
-      "big_net": 39967992.73,
-      "mid_net": 48820768.96,
-      "small_net": 25552218.48,
+      "big_net": 40915092.73,
+      "mid_net": 48934420.96,
+      "small_net": 25725853.48,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6838,21 +6856,21 @@
       "name": "信雅达",
       "price": 11.14,
       "change_pct": 9.9704,
-      "total_amount": 177271429.03,
+      "total_amount": 177366119.03,
       "main_net_inflow": 101423329.03,
-      "main_inflow_ratio": 57.2136,
+      "main_inflow_ratio": 57.183,
       "super_net": 71089427.03,
       "big_net": 30333902.0,
       "mid_net": 13988416.0,
-      "small_net": 9975870.0,
+      "small_net": 10070560.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6871,10 +6889,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6882,13 +6900,13 @@
       "name": "锦江在线",
       "price": 10.13,
       "change_pct": 9.9891,
-      "total_amount": 156228082.01,
+      "total_amount": 156244290.01,
       "main_net_inflow": 89204991.14,
-      "main_inflow_ratio": 57.0992,
+      "main_inflow_ratio": 57.0933,
       "super_net": 59681690.0,
       "big_net": 29523301.14,
       "mid_net": 14756713.13,
-      "small_net": 11361754.0,
+      "small_net": 11377962.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -6896,7 +6914,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6904,21 +6922,21 @@
       "name": "浙大网新",
       "price": 9.45,
       "change_pct": 10.0116,
-      "total_amount": 1804245756.05,
-      "main_net_inflow": 964523469.95,
-      "main_inflow_ratio": 53.4585,
+      "total_amount": 1805364636.05,
+      "main_net_inflow": 964807914.95,
+      "main_inflow_ratio": 53.4412,
       "super_net": 757481358.59,
-      "big_net": 207042111.36,
-      "mid_net": 76485361.05,
-      "small_net": 31209163.65,
+      "big_net": 207326556.36,
+      "mid_net": 76861471.05,
+      "small_net": 31667488.65,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 9.6413,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6940,7 +6958,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -6948,123 +6966,13 @@
       "name": "三六零",
       "price": 8.76,
       "change_pct": 10.0503,
-      "total_amount": 870424729.06,
-      "main_net_inflow": 598709738.02,
-      "main_inflow_ratio": 68.7836,
+      "total_amount": 872689189.06,
+      "main_net_inflow": 599016338.02,
+      "main_inflow_ratio": 68.6403,
       "super_net": 476663026.54,
-      "big_net": 122046711.48,
-      "mid_net": 66301549.2,
-      "small_net": 33771849.84,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 20.6961,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "603051",
-      "name": "鹿山新材",
-      "price": 35.39,
-      "change_pct": 10.0093,
-      "total_amount": 398023448.13,
-      "main_net_inflow": 255933189.45,
-      "main_inflow_ratio": 64.301,
-      "super_net": 235594804.18,
-      "big_net": 20338385.27,
-      "mid_net": 14977048.0,
-      "small_net": 11529920.44,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "603108",
-      "name": "润达医疗",
-      "price": 8.05,
-      "change_pct": 9.9727,
-      "total_amount": 235792873.38,
-      "main_net_inflow": 120665357.06,
-      "main_inflow_ratio": 51.1743,
-      "super_net": 88250244.68,
-      "big_net": 32415112.38,
-      "mid_net": 12847408.56,
-      "small_net": 9997075.6,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "603171",
-      "name": "税友股份",
-      "price": 41.59,
-      "change_pct": 9.9974,
-      "total_amount": 210117684.38,
-      "main_net_inflow": 119433743.16,
-      "main_inflow_ratio": 56.8414,
-      "super_net": 89762079.33,
-      "big_net": 29671663.83,
-      "mid_net": 14929250.0,
-      "small_net": 13012927.0,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "603293",
-      "name": "埃泰克",
-      "price": 30.87,
-      "change_pct": 10.0143,
-      "total_amount": 97362159.82,
-      "main_net_inflow": 49122546.63,
-      "main_inflow_ratio": 50.4534,
-      "super_net": 20443893.55,
-      "big_net": 28678653.08,
-      "mid_net": 5386696.75,
-      "small_net": 4351061.96,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "603955",
-      "name": "灵动股份",
-      "price": 32.52,
-      "change_pct": 10.0135,
-      "total_amount": 220979335.0,
-      "main_net_inflow": 111039612.0,
-      "main_inflow_ratio": 50.2489,
-      "super_net": 70629923.0,
-      "big_net": 40409689.0,
-      "mid_net": 9307457.0,
-      "small_net": 6982252.0,
+      "big_net": 122353311.48,
+      "mid_net": 67054033.2,
+      "small_net": 34977225.84,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -7072,7 +6980,117 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "603051",
+      "name": "鹿山新材",
+      "price": 35.39,
+      "change_pct": 10.0093,
+      "total_amount": 398034065.13,
+      "main_net_inflow": 255933189.45,
+      "main_inflow_ratio": 64.2993,
+      "super_net": 235594804.18,
+      "big_net": 20338385.27,
+      "mid_net": 14977048.0,
+      "small_net": 11540537.44,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "603108",
+      "name": "润达医疗",
+      "price": 8.05,
+      "change_pct": 9.9727,
+      "total_amount": 235947433.38,
+      "main_net_inflow": 120665357.06,
+      "main_inflow_ratio": 51.1408,
+      "super_net": 88250244.68,
+      "big_net": 32415112.38,
+      "mid_net": 12847408.56,
+      "small_net": 10151635.6,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "603171",
+      "name": "税友股份",
+      "price": 41.59,
+      "change_pct": 9.9974,
+      "total_amount": 210512789.38,
+      "main_net_inflow": 119433743.16,
+      "main_inflow_ratio": 56.7347,
+      "super_net": 89762079.33,
+      "big_net": 29671663.83,
+      "mid_net": 15083133.0,
+      "small_net": 13254149.0,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "603293",
+      "name": "埃泰克",
+      "price": 30.87,
+      "change_pct": 10.0143,
+      "total_amount": 97516509.82,
+      "main_net_inflow": 49122546.63,
+      "main_inflow_ratio": 50.3736,
+      "super_net": 20443893.55,
+      "big_net": 28678653.08,
+      "mid_net": 5386696.75,
+      "small_net": 4505411.96,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "603955",
+      "name": "灵动股份",
+      "price": 32.52,
+      "change_pct": 10.0135,
+      "total_amount": 221350063.0,
+      "main_net_inflow": 111039612.0,
+      "main_inflow_ratio": 50.1647,
+      "super_net": 70629923.0,
+      "big_net": 40409689.0,
+      "mid_net": 9616397.0,
+      "small_net": 7044040.0,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7102,35 +7120,13 @@
       "name": "罗曼股份",
       "price": 67.84,
       "change_pct": 10.0049,
-      "total_amount": 262770764.8,
+      "total_amount": 263171020.8,
       "main_net_inflow": 139391268.2,
-      "main_inflow_ratio": 53.0467,
+      "main_inflow_ratio": 52.966,
       "super_net": 86716691.0,
       "big_net": 52674577.2,
-      "mid_net": 14251200.6,
-      "small_net": 7845752.0,
-      "source": "sina_single",
-      "features": {
-        "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 35.7143,
-        "interval_seconds": 342,
-        "warming": true,
-        "warming_reason": "insufficient_coverage"
-      }
-    },
-    {
-      "code": "605398",
-      "name": "新炬网络",
-      "price": 23.03,
-      "change_pct": 9.9809,
-      "total_amount": 103176184.48,
-      "main_net_inflow": 56621154.48,
-      "main_inflow_ratio": 54.8781,
-      "super_net": 29680299.84,
-      "big_net": 26940854.64,
-      "mid_net": 10863836.0,
-      "small_net": 7369908.0,
+      "mid_net": 14515776.6,
+      "small_net": 7981432.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -7138,7 +7134,29 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
+      }
+    },
+    {
+      "code": "605398",
+      "name": "新炬网络",
+      "price": 23.03,
+      "change_pct": 9.9809,
+      "total_amount": 103210729.48,
+      "main_net_inflow": 56621154.48,
+      "main_inflow_ratio": 54.8598,
+      "super_net": 29680299.84,
+      "big_net": 26940854.64,
+      "mid_net": 10863836.0,
+      "small_net": 7404453.0,
+      "source": "sina_single",
+      "features": {
+        "roll_net_30m": null,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
+        "warming": true,
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7157,10 +7175,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     }
   ],
@@ -7168,23 +7186,23 @@
     {
       "code": "001205",
       "name": "盛航股份",
-      "price": 11.49,
-      "change_pct": 0.4371,
-      "total_amount": 46962761.76,
-      "main_net_inflow": -17223896.6,
-      "main_inflow_ratio": -36.6756,
+      "price": 11.51,
+      "change_pct": 0.6119,
+      "total_amount": 47600042.76,
+      "main_net_inflow": -16890106.6,
+      "main_inflow_ratio": -35.4834,
       "super_net": -11763858.76,
-      "big_net": -5460037.84,
-      "mid_net": 587492.68,
-      "small_net": 1527080.0,
+      "big_net": -5126247.84,
+      "mid_net": 515168.68,
+      "small_net": 1712291.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -11.3003,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7203,10 +7221,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -57.9738,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7214,21 +7232,21 @@
       "name": "荣盛发展",
       "price": 0.61,
       "change_pct": -10.2941,
-      "total_amount": 53532563.0,
+      "total_amount": 53808222.0,
       "main_net_inflow": -41363490.0,
-      "main_inflow_ratio": -77.2679,
+      "main_inflow_ratio": -76.8721,
       "super_net": -38697729.0,
       "big_net": -2665761.0,
       "mid_net": -4035272.0,
-      "small_net": -8133801.0,
+      "small_net": -8409460.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7236,21 +7254,21 @@
       "name": "美邦服饰",
       "price": 0.84,
       "change_pct": -9.6774,
-      "total_amount": 23636676.0,
+      "total_amount": 23642304.0,
       "main_net_inflow": -13540044.0,
-      "main_inflow_ratio": -57.284,
+      "main_inflow_ratio": -57.2704,
       "super_net": -12491892.0,
       "big_net": -1048152.0,
       "mid_net": -3730860.0,
-      "small_net": -6365772.0,
+      "small_net": -6371400.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7258,21 +7276,21 @@
       "name": "宇顺电子",
       "price": 23.18,
       "change_pct": -10.0155,
-      "total_amount": 71658652.0,
+      "total_amount": 71774552.0,
       "main_net_inflow": -55177672.0,
-      "main_inflow_ratio": -77.0007,
+      "main_inflow_ratio": -76.8764,
       "super_net": -46897776.0,
       "big_net": -8279896.0,
-      "mid_net": -8043460.0,
-      "small_net": -8437520.0,
+      "mid_net": -8113000.0,
+      "small_net": -8483880.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -75.1304,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7291,10 +7309,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7313,10 +7331,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -57.7038,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7324,13 +7342,13 @@
       "name": "绿地控股",
       "price": 0.88,
       "change_pct": -10.2041,
-      "total_amount": 82505104.0,
+      "total_amount": 82726248.0,
       "main_net_inflow": -55752752.0,
-      "main_inflow_ratio": -67.5749,
+      "main_inflow_ratio": -67.3943,
       "super_net": -40736432.0,
       "big_net": -15016320.0,
-      "mid_net": -13793648.0,
-      "small_net": -12958704.0,
+      "mid_net": -13853048.0,
+      "small_net": -13120448.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -7338,7 +7356,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7346,13 +7364,13 @@
       "name": "上海银行",
       "price": 8.33,
       "change_pct": -1.1862,
-      "total_amount": 359279527.63,
-      "main_net_inflow": -114074677.82,
-      "main_inflow_ratio": -31.751,
+      "total_amount": 369987601.63,
+      "main_net_inflow": -113441903.82,
+      "main_inflow_ratio": -30.661,
       "super_net": -92984709.82,
-      "big_net": -21089968.0,
-      "mid_net": 13223952.95,
-      "small_net": 4970153.28,
+      "big_net": -20457194.0,
+      "mid_net": 16309815.95,
+      "small_net": 6424134.28,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -7360,7 +7378,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "counter_reset"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7368,21 +7386,21 @@
       "name": "浙商银行",
       "price": 2.95,
       "change_pct": -0.6734,
-      "total_amount": 334017294.0,
+      "total_amount": 337222522.0,
       "main_net_inflow": -113615200.38,
-      "main_inflow_ratio": -34.0148,
+      "main_inflow_ratio": -33.6915,
       "super_net": -112025616.38,
       "big_net": -1589584.0,
-      "mid_net": -5234821.5,
-      "small_net": 1439987.88,
+      "mid_net": -5261688.5,
+      "small_net": 1611162.88,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 2,
-        "inc_ratio_5m": 20.4679,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7423,10 +7441,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     }
   ],
@@ -7546,21 +7564,21 @@
       "name": "中交发展",
       "price": 3.98,
       "change_pct": 9.9447,
-      "total_amount": 55484189.32,
-      "main_net_inflow": 28982103.32,
-      "main_inflow_ratio": 52.2349,
-      "super_net": 18179617.32,
-      "big_net": 10802486.0,
-      "mid_net": 8422689.0,
-      "small_net": 7259013.0,
+      "total_amount": 59856219.32,
+      "main_net_inflow": 32577635.32,
+      "main_inflow_ratio": 54.4265,
+      "super_net": 20831093.32,
+      "big_net": 11746542.0,
+      "mid_net": 8830241.0,
+      "small_net": 7627959.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7645,10 +7663,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7678,21 +7696,21 @@
       "name": "国光电器",
       "price": 14.81,
       "change_pct": 10.0297,
-      "total_amount": 2649791112.62,
-      "main_net_inflow": 1873428355.65,
-      "main_inflow_ratio": 70.701,
-      "super_net": 1700648335.32,
-      "big_net": 172780020.33,
-      "mid_net": 75040329.89,
-      "small_net": 27136481.48,
+      "total_amount": 2666542703.62,
+      "main_net_inflow": 1885366696.65,
+      "main_inflow_ratio": 70.7045,
+      "super_net": 1705763709.32,
+      "big_net": 179602987.33,
+      "mid_net": 78356288.89,
+      "small_net": 28633772.48,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 92.3357,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7744,21 +7762,21 @@
       "name": "利欧股份",
       "price": 4.35,
       "change_pct": 10.1266,
-      "total_amount": 2013156883.22,
-      "main_net_inflow": 1038604969.01,
-      "main_inflow_ratio": 51.5909,
-      "super_net": 871044474.49,
-      "big_net": 167560494.52,
-      "mid_net": 80466296.25,
-      "small_net": 16350251.92,
+      "total_amount": 2031165013.22,
+      "main_net_inflow": 1048118419.01,
+      "main_inflow_ratio": 51.6018,
+      "super_net": 875431014.49,
+      "big_net": 172687404.52,
+      "mid_net": 86643296.25,
+      "small_net": 18667931.92,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 2,
-        "inc_ratio_5m": 15.4716,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7821,10 +7839,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -7920,21 +7938,21 @@
       "name": "通鼎互联",
       "price": 14.05,
       "change_pct": 10.0235,
-      "total_amount": 950900005.71,
+      "total_amount": 952230540.71,
       "main_net_inflow": 639824276.44,
-      "main_inflow_ratio": 67.2862,
+      "main_inflow_ratio": 67.1922,
       "super_net": 503620718.04,
       "big_net": 136203558.4,
-      "mid_net": 59530793.45,
-      "small_net": 27929509.5,
+      "mid_net": 59948078.45,
+      "small_net": 28842759.5,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8074,13 +8092,13 @@
       "name": "宇环数控",
       "price": 21.26,
       "change_pct": 9.9845,
-      "total_amount": 234278884.0,
-      "main_net_inflow": 122364899.0,
-      "main_inflow_ratio": 52.2304,
+      "total_amount": 234923062.0,
+      "main_net_inflow": 122896399.0,
+      "main_inflow_ratio": 52.3135,
       "super_net": 69729524.0,
-      "big_net": 52635375.0,
+      "big_net": 53166875.0,
       "mid_net": 21722956.0,
-      "small_net": 7991437.0,
+      "small_net": 8104115.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -8088,7 +8106,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8217,10 +8235,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8316,21 +8334,21 @@
       "name": "中国软件",
       "price": 31.57,
       "change_pct": 10.0,
-      "total_amount": 664620539.07,
-      "main_net_inflow": 369734115.03,
-      "main_inflow_ratio": 55.6309,
+      "total_amount": 665854926.07,
+      "main_net_inflow": 370681215.03,
+      "main_inflow_ratio": 55.67,
       "super_net": 329766122.3,
-      "big_net": 39967992.73,
-      "mid_net": 48820768.96,
-      "small_net": 25552218.48,
+      "big_net": 40915092.73,
+      "mid_net": 48934420.96,
+      "small_net": 25725853.48,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8360,21 +8378,21 @@
       "name": "信雅达",
       "price": 11.14,
       "change_pct": 9.9704,
-      "total_amount": 177271429.03,
+      "total_amount": 177366119.03,
       "main_net_inflow": 101423329.03,
-      "main_inflow_ratio": 57.2136,
+      "main_inflow_ratio": 57.183,
       "super_net": 71089427.03,
       "big_net": 30333902.0,
       "mid_net": 13988416.0,
-      "small_net": 9975870.0,
+      "small_net": 10070560.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8393,10 +8411,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8404,13 +8422,13 @@
       "name": "锦江在线",
       "price": 10.13,
       "change_pct": 9.9891,
-      "total_amount": 156228082.01,
+      "total_amount": 156244290.01,
       "main_net_inflow": 89204991.14,
-      "main_inflow_ratio": 57.0992,
+      "main_inflow_ratio": 57.0933,
       "super_net": 59681690.0,
       "big_net": 29523301.14,
       "mid_net": 14756713.13,
-      "small_net": 11361754.0,
+      "small_net": 11377962.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -8418,7 +8436,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8426,21 +8444,21 @@
       "name": "浙大网新",
       "price": 9.45,
       "change_pct": 10.0116,
-      "total_amount": 1804245756.05,
-      "main_net_inflow": 964523469.95,
-      "main_inflow_ratio": 53.4585,
+      "total_amount": 1805364636.05,
+      "main_net_inflow": 964807914.95,
+      "main_inflow_ratio": 53.4412,
       "super_net": 757481358.59,
-      "big_net": 207042111.36,
-      "mid_net": 76485361.05,
-      "small_net": 31209163.65,
+      "big_net": 207326556.36,
+      "mid_net": 76861471.05,
+      "small_net": 31667488.65,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 9.6413,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8506,7 +8524,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8536,21 +8554,21 @@
       "name": "三六零",
       "price": 8.76,
       "change_pct": 10.0503,
-      "total_amount": 870424729.06,
-      "main_net_inflow": 598709738.02,
-      "main_inflow_ratio": 68.7836,
+      "total_amount": 872689189.06,
+      "main_net_inflow": 599016338.02,
+      "main_inflow_ratio": 68.6403,
       "super_net": 476663026.54,
-      "big_net": 122046711.48,
-      "mid_net": 66301549.2,
-      "small_net": 33771849.84,
+      "big_net": 122353311.48,
+      "mid_net": 67054033.2,
+      "small_net": 34977225.84,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 20.6961,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8668,21 +8686,21 @@
       "name": "鹿山新材",
       "price": 35.39,
       "change_pct": 10.0093,
-      "total_amount": 398023448.13,
+      "total_amount": 398034065.13,
       "main_net_inflow": 255933189.45,
-      "main_inflow_ratio": 64.301,
+      "main_inflow_ratio": 64.2993,
       "super_net": 235594804.18,
       "big_net": 20338385.27,
       "mid_net": 14977048.0,
-      "small_net": 11529920.44,
+      "small_net": 11540537.44,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8712,21 +8730,21 @@
       "name": "润达医疗",
       "price": 8.05,
       "change_pct": 9.9727,
-      "total_amount": 235792873.38,
+      "total_amount": 235947433.38,
       "main_net_inflow": 120665357.06,
-      "main_inflow_ratio": 51.1743,
+      "main_inflow_ratio": 51.1408,
       "super_net": 88250244.68,
       "big_net": 32415112.38,
       "mid_net": 12847408.56,
-      "small_net": 9997075.6,
+      "small_net": 10151635.6,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8756,21 +8774,21 @@
       "name": "税友股份",
       "price": 41.59,
       "change_pct": 9.9974,
-      "total_amount": 210117684.38,
+      "total_amount": 210512789.38,
       "main_net_inflow": 119433743.16,
-      "main_inflow_ratio": 56.8414,
+      "main_inflow_ratio": 56.7347,
       "super_net": 89762079.33,
       "big_net": 29671663.83,
-      "mid_net": 14929250.0,
-      "small_net": 13012927.0,
+      "mid_net": 15083133.0,
+      "small_net": 13254149.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8800,21 +8818,21 @@
       "name": "埃泰克",
       "price": 30.87,
       "change_pct": 10.0143,
-      "total_amount": 97362159.82,
+      "total_amount": 97516509.82,
       "main_net_inflow": 49122546.63,
-      "main_inflow_ratio": 50.4534,
+      "main_inflow_ratio": 50.3736,
       "super_net": 20443893.55,
       "big_net": 28678653.08,
       "mid_net": 5386696.75,
-      "small_net": 4351061.96,
+      "small_net": 4505411.96,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8910,13 +8928,13 @@
       "name": "灵动股份",
       "price": 32.52,
       "change_pct": 10.0135,
-      "total_amount": 220979335.0,
+      "total_amount": 221350063.0,
       "main_net_inflow": 111039612.0,
-      "main_inflow_ratio": 50.2489,
+      "main_inflow_ratio": 50.1647,
       "super_net": 70629923.0,
       "big_net": 40409689.0,
-      "mid_net": 9307457.0,
-      "small_net": 6982252.0,
+      "mid_net": 9616397.0,
+      "small_net": 7044040.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -8924,7 +8942,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8954,21 +8972,21 @@
       "name": "罗曼股份",
       "price": 67.84,
       "change_pct": 10.0049,
-      "total_amount": 262770764.8,
+      "total_amount": 263171020.8,
       "main_net_inflow": 139391268.2,
-      "main_inflow_ratio": 53.0467,
+      "main_inflow_ratio": 52.966,
       "super_net": 86716691.0,
       "big_net": 52674577.2,
-      "mid_net": 14251200.6,
-      "small_net": 7845752.0,
+      "mid_net": 14515776.6,
+      "small_net": 7981432.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 1,
-        "inc_ratio_5m": 35.7143,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -8998,13 +9016,13 @@
       "name": "新炬网络",
       "price": 23.03,
       "change_pct": 9.9809,
-      "total_amount": 103176184.48,
+      "total_amount": 103210729.48,
       "main_net_inflow": 56621154.48,
-      "main_inflow_ratio": 54.8781,
+      "main_inflow_ratio": 54.8598,
       "super_net": 29680299.84,
       "big_net": 26940854.64,
       "mid_net": 10863836.0,
-      "small_net": 7369908.0,
+      "small_net": 7404453.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -9012,7 +9030,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -9031,10 +9049,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     }
   ],
@@ -9460,23 +9478,23 @@
     {
       "code": "001205",
       "name": "盛航股份",
-      "price": 11.49,
-      "change_pct": 0.4371,
-      "total_amount": 46962761.76,
-      "main_net_inflow": -17223896.6,
-      "main_inflow_ratio": -36.6756,
+      "price": 11.51,
+      "change_pct": 0.6119,
+      "total_amount": 47600042.76,
+      "main_net_inflow": -16890106.6,
+      "main_inflow_ratio": -35.4834,
       "super_net": -11763858.76,
-      "big_net": -5460037.84,
-      "mid_net": 587492.68,
-      "small_net": 1527080.0,
+      "big_net": -5126247.84,
+      "mid_net": 515168.68,
+      "small_net": 1712291.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -11.3003,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -9627,10 +9645,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -57.9738,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -9660,21 +9678,21 @@
       "name": "荣盛发展",
       "price": 0.61,
       "change_pct": -10.2941,
-      "total_amount": 53532563.0,
+      "total_amount": 53808222.0,
       "main_net_inflow": -41363490.0,
-      "main_inflow_ratio": -77.2679,
+      "main_inflow_ratio": -76.8721,
       "super_net": -38697729.0,
       "big_net": -2665761.0,
       "mid_net": -4035272.0,
-      "small_net": -8133801.0,
+      "small_net": -8409460.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -9880,21 +9898,21 @@
       "name": "美邦服饰",
       "price": 0.84,
       "change_pct": -9.6774,
-      "total_amount": 23636676.0,
+      "total_amount": 23642304.0,
       "main_net_inflow": -13540044.0,
-      "main_inflow_ratio": -57.284,
+      "main_inflow_ratio": -57.2704,
       "super_net": -12491892.0,
       "big_net": -1048152.0,
       "mid_net": -3730860.0,
-      "small_net": -6365772.0,
+      "small_net": -6371400.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -9924,21 +9942,21 @@
       "name": "宇顺电子",
       "price": 23.18,
       "change_pct": -10.0155,
-      "total_amount": 71658652.0,
+      "total_amount": 71774552.0,
       "main_net_inflow": -55177672.0,
-      "main_inflow_ratio": -77.0007,
+      "main_inflow_ratio": -76.8764,
       "super_net": -46897776.0,
       "big_net": -8279896.0,
-      "mid_net": -8043460.0,
-      "small_net": -8437520.0,
+      "mid_net": -8113000.0,
+      "small_net": -8483880.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -75.1304,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -10463,10 +10481,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -10815,10 +10833,10 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": -57.7038,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -10826,13 +10844,13 @@
       "name": "绿地控股",
       "price": 0.88,
       "change_pct": -10.2041,
-      "total_amount": 82505104.0,
+      "total_amount": 82726248.0,
       "main_net_inflow": -55752752.0,
-      "main_inflow_ratio": -67.5749,
+      "main_inflow_ratio": -67.3943,
       "super_net": -40736432.0,
       "big_net": -15016320.0,
-      "mid_net": -13793648.0,
-      "small_net": -12958704.0,
+      "mid_net": -13853048.0,
+      "small_net": -13120448.0,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -10840,7 +10858,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -11156,13 +11174,13 @@
       "name": "上海银行",
       "price": 8.33,
       "change_pct": -1.1862,
-      "total_amount": 359279527.63,
-      "main_net_inflow": -114074677.82,
-      "main_inflow_ratio": -31.751,
+      "total_amount": 369987601.63,
+      "main_net_inflow": -113441903.82,
+      "main_inflow_ratio": -30.661,
       "super_net": -92984709.82,
-      "big_net": -21089968.0,
-      "mid_net": 13223952.95,
-      "small_net": 4970153.28,
+      "big_net": -20457194.0,
+      "mid_net": 16309815.95,
+      "small_net": 6424134.28,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
@@ -11170,7 +11188,7 @@
         "inc_ratio_5m": null,
         "interval_seconds": null,
         "warming": true,
-        "warming_reason": "counter_reset"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -11310,21 +11328,21 @@
       "name": "浙商银行",
       "price": 2.95,
       "change_pct": -0.6734,
-      "total_amount": 334017294.0,
+      "total_amount": 337222522.0,
       "main_net_inflow": -113615200.38,
-      "main_inflow_ratio": -34.0148,
+      "main_inflow_ratio": -33.6915,
       "super_net": -112025616.38,
       "big_net": -1589584.0,
-      "mid_net": -5234821.5,
-      "small_net": 1439987.88,
+      "mid_net": -5261688.5,
+      "small_net": 1611162.88,
       "source": "sina_single",
       "features": {
         "roll_net_30m": null,
-        "acc_win": 2,
-        "inc_ratio_5m": 20.4679,
-        "interval_seconds": 342,
+        "acc_win": 0,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     },
     {
@@ -11739,29 +11757,29 @@
       "features": {
         "roll_net_30m": null,
         "acc_win": 0,
-        "inc_ratio_5m": 0.0,
-        "interval_seconds": 342,
+        "inc_ratio_5m": null,
+        "interval_seconds": null,
         "warming": true,
-        "warming_reason": "insufficient_coverage"
+        "warming_reason": "batch_partial"
       }
     }
   ],
   "features": {
-    "600611": {
+    "600797": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
-    "002491": {
+    "002039": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "601229": {
       "roll_net_30m": null,
@@ -11769,71 +11787,7 @@
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "counter_reset"
-    },
-    "001325": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "600234": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "002131": {
-      "roll_net_30m": null,
-      "acc_win": 2,
-      "inc_ratio_5m": 15.4716,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "000736": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "001205": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": -11.3003,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "605118": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "603293": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "002039": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": -57.9738,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "002903": {
       "roll_net_30m": null,
@@ -11841,15 +11795,7 @@
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "002045": {
-      "roll_net_30m": null,
-      "acc_win": 1,
-      "inc_ratio_5m": 92.3357,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "605398": {
       "roll_net_30m": null,
@@ -11857,7 +11803,47 @@
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
+    },
+    "601360": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "001325": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "600536": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "603108": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "000736": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
     },
     "603955": {
       "roll_net_30m": null,
@@ -11865,143 +11851,39 @@
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
-    "603108": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "605577": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "605289": {
-      "roll_net_30m": null,
-      "acc_win": 1,
-      "inc_ratio_5m": 35.7143,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "605255": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "600881": {
+    "600575": {
       "roll_net_30m": null,
       "acc_win": 0,
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
-    "600797": {
-      "roll_net_30m": null,
-      "acc_win": 1,
-      "inc_ratio_5m": 9.6413,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "002146": {
+    "603293": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "600575": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": -57.7038,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "603171": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "002269": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "003010": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "002289": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": -75.1304,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "600571": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "601360": {
-      "roll_net_30m": null,
-      "acc_win": 1,
-      "inc_ratio_5m": 20.6961,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "601916": {
-      "roll_net_30m": null,
-      "acc_win": 2,
-      "inc_ratio_5m": 20.4679,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "002238": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
-    },
-    "600536": {
-      "roll_net_30m": null,
-      "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
-      "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "600650": {
       "roll_net_30m": null,
@@ -12009,23 +11891,23 @@
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
-    "603351": {
+    "601916": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
-    "603051": {
+    "605255": {
       "roll_net_30m": null,
       "acc_win": 0,
-      "inc_ratio_5m": 0.0,
-      "interval_seconds": 342,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
     },
     "600606": {
       "roll_net_30m": null,
@@ -12033,8 +11915,130 @@
       "inc_ratio_5m": null,
       "interval_seconds": null,
       "warming": true,
-      "warming_reason": "insufficient_coverage"
+      "warming_reason": "batch_partial"
+    },
+    "600234": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "002146": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "603171": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "605577": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "600571": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "002131": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "600881": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "600611": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "002269": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "605289": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "002491": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "002045": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "001205": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "603051": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
+    },
+    "002289": {
+      "roll_net_30m": null,
+      "acc_win": 0,
+      "inc_ratio_5m": null,
+      "interval_seconds": null,
+      "warming": true,
+      "warming_reason": "batch_partial"
     }
   },
-  "auto_fallback": null
+  "auto_fallback": [
+    "refine_coverage"
+  ]
 }
