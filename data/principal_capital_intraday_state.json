@@ -71,20 +71,20 @@
       "session": "pm",
       "selected_snapshot_id": "95940f2bcb6c46fca8c6b15358daa275",
       "finalizer_due_at": "2026-12-22T15:05:00+08:00",
-      "queued_at": "2026-12-22T15:26:12.130457+08:00",
-      "started_at": "2026-12-22T15:26:12.130457+08:00",
+      "queued_at": "2026-12-22T23:14:53.983196+08:00",
+      "started_at": "2026-12-22T23:14:53.983196+08:00",
       "completed_at": null,
       "attempt_count": 0,
-      "dispatch_count": 2,
+      "dispatch_count": 3,
       "max_attempts": 3,
-      "next_retry_at": "2026-12-22T15:27:12.130457+08:00",
+      "next_retry_at": "2026-12-22T23:15:53.983196+08:00",
       "last_error_code": "SNAPSHOT_NOT_READY",
       "last_error_message": "SNAPSHOT_NOT_READY",
-      "last_error_at": "2026-12-22T15:26:12.130457+08:00",
+      "last_error_at": "2026-12-22T23:14:53.983196+08:00",
       "skip_reason": null,
       "trigger_source": "reconciler",
-      "worker_id": "50999949902:1:reconcile",
-      "run_id": "8392c59a2fbf4ce0b1f1a66a477577ad",
+      "worker_id": "51092779779:1:reconcile",
+      "run_id": "81194802550547fcb11db0bfed4854bd",
       "history": [
         {
           "from": "not_attempted",
@@ -132,6 +132,30 @@
           "at": "2026-12-22T15:26:12.130457+08:00",
           "reason": "SNAPSHOT_NOT_READY",
           "worker_id": "50999949902:1:reconcile",
+          "error": "SNAPSHOT_NOT_READY"
+        },
+        {
+          "from": "retry_wait",
+          "to": "queued",
+          "at": "2026-12-22T23:14:53.983196+08:00",
+          "reason": "reconciler",
+          "worker_id": null,
+          "error": null
+        },
+        {
+          "from": "queued",
+          "to": "running",
+          "at": "2026-12-22T23:14:53.983196+08:00",
+          "reason": null,
+          "worker_id": "51092779779:1:reconcile",
+          "error": null
+        },
+        {
+          "from": "running",
+          "to": "retry_wait",
+          "at": "2026-12-22T23:14:53.983196+08:00",
+          "reason": "SNAPSHOT_NOT_READY",
+          "worker_id": "51092779779:1:reconcile",
           "error": "SNAPSHOT_NOT_READY"
         }
       ],
