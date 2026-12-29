@@ -590,13 +590,13 @@
     "asset": "zt_pool",
     "source": "live",
     "fetched_at": "2026-12-29T01:41:15.737144+08:00",
-    "age_seconds": 0,
+    "age_seconds": 79450,
     "record_count": 44,
     "requested_count": 0,
     "received_count": 44,
     "missing_count": 0,
     "status": "fresh",
-    "trading_session": "pre",
+    "trading_session": "post",
     "degraded_from": null,
     "error": null
   },
@@ -605,13 +605,13 @@
       "asset": "zt_pool",
       "source": "live",
       "fetched_at": "2026-12-29T01:41:15.737144+08:00",
-      "age_seconds": 0,
+      "age_seconds": 79450,
       "record_count": 44,
       "requested_count": 0,
       "received_count": 44,
       "missing_count": 0,
       "status": "fresh",
-      "trading_session": "pre",
+      "trading_session": "post",
       "degraded_from": null,
       "error": null
     },
@@ -619,55 +619,55 @@
       "asset": "index_snapshot",
       "source": "live",
       "fetched_at": "2026-12-29T01:41:15.095365+08:00",
-      "age_seconds": 0,
+      "age_seconds": 79451,
       "record_count": 1,
       "requested_count": 0,
       "received_count": 0,
       "missing_count": 0,
       "status": "fresh",
-      "trading_session": "pre",
+      "trading_session": "post",
       "degraded_from": null,
       "error": null
     },
     "quotes": {
       "asset": "quotes",
       "source": "live",
-      "fetched_at": "2026-12-29T01:43:20.954854+08:00",
+      "fetched_at": "2026-12-29T23:46:16.572501+08:00",
       "age_seconds": 0,
-      "record_count": 2809,
-      "requested_count": 2809,
-      "received_count": 2809,
+      "record_count": 2814,
+      "requested_count": 2814,
+      "received_count": 2814,
       "missing_count": 0,
       "status": "fresh",
-      "trading_session": "pre",
+      "trading_session": "post",
       "degraded_from": null,
       "error": null
     }
   },
-  "total_scored": 1,
+  "total_scored": 2,
   "strong_buy": 0,
-  "buy": 0,
+  "buy": 1,
   "watch": 1,
   "results": [
     {
       "rank": 1,
-      "code": "002519",
-      "name": "银河电子",
-      "zt_date": "2026-12-23",
-      "added_date": "2026-09-11",
-      "ref_price": 4.91,
-      "current_price": 4.6,
-      "drop_pct": -6.31,
-      "total_score": 68.3,
+      "code": "000711",
+      "name": "京蓝科技",
+      "zt_date": "2026-11-24",
+      "added_date": "2026-09-01",
+      "ref_price": 4.25,
+      "current_price": 3.94,
+      "drop_pct": -7.29,
+      "total_score": 70.4,
       "event_impact": 0.0,
-      "adjusted_score": 54.0,
-      "recommendation": "WATCH",
+      "adjusted_score": 69.0,
+      "recommendation": "BUY",
       "factors": {
         "pullback": {
           "name": "回撤幅度",
           "score": 10.0,
           "weight": 0.14,
-          "detail": "回撤6.3%，落入5.0-8.0%目标区间",
+          "detail": "回撤7.3%，落入5.0-8.0%目标区间",
           "passed": true
         },
         "volume_trend": {
@@ -702,21 +702,21 @@
           "name": "流通市值",
           "score": 10.0,
           "weight": 0.1,
-          "detail": "流通市值52亿，典型中小盘，弹性佳",
+          "detail": "流通市值93亿，典型中小盘，弹性佳",
           "passed": true
         },
         "volume_ratio": {
           "name": "量比",
-          "score": 10,
+          "score": 10.0,
           "weight": 0.08,
-          "detail": "量比=1.1，偏低但尚可",
+          "detail": "量比=1.9，温和放量，最佳换手区间",
           "passed": true
         },
         "turnover": {
           "name": "换手率",
           "score": 7.0,
           "weight": 0.07,
-          "detail": "换手率=9.2%，偏高，注意游资痕迹",
+          "detail": "换手率=8.5%，偏高，注意游资痕迹",
           "passed": true
         },
         "pe": {
@@ -728,9 +728,9 @@
         },
         "zt_quality": {
           "name": "涨停质量",
-          "score": 6.5,
+          "score": 10.0,
           "weight": 0.06,
-          "detail": "封板13:51，午后封板; 炸板0次，未超过配置上限; 30天内1次涨停",
+          "detail": "封板09:39，早盘封板; 炸板0次，未超过配置上限; 30天内0次涨停，非妖股",
           "passed": true
         },
         "event_bonus": {
@@ -750,25 +750,25 @@
       },
       "price_history": [],
       "audit": {
-        "code": "002519",
-        "name": "银河电子",
+        "code": "000711",
+        "name": "京蓝科技",
         "audit_status": "fail",
         "fail_count": 1,
         "warn_count": 1,
         "pass_count": 3,
-        "original_rec": "BUY",
-        "adjusted_rec": "WATCH",
+        "original_rec": "STRONG_BUY",
+        "adjusted_rec": "BUY",
         "downgraded": true,
         "validations": [
           {
             "name": "价格校验",
             "status": "pass",
-            "detail": "现价4.60在合理范围"
+            "detail": "现价3.94在合理范围"
           },
           {
             "name": "封板时间",
             "status": "pass",
-            "detail": "封板时间13:51有效"
+            "detail": "封板时间09:39有效"
           },
           {
             "name": "数据完整性",
@@ -778,7 +778,7 @@
           {
             "name": "回撤校验",
             "status": "pass",
-            "detail": "参考价回撤-6.31%验证一致"
+            "detail": "参考价回撤-7.29%验证一致"
           },
           {
             "name": "财务校验",
@@ -790,10 +790,161 @@
       "risk_override": null,
       "evidence": {
         "entry_reason": "watchlist_drawdown",
-        "zt_date": "2026-12-23",
-        "added_date": "2026-09-11",
+        "zt_date": "2026-11-24",
+        "added_date": "2026-09-01",
         "quote_source": "live",
-        "quote_fetched_at": "2026-12-29T01:43:20.954854+08:00",
+        "quote_fetched_at": "2026-12-29T23:46:16.572501+08:00",
+        "zt_source": "live",
+        "zt_fetched_at": "2026-12-29T01:41:15.737144+08:00",
+        "index_fetched_at": "2026-12-29T01:41:15.095365+08:00",
+        "history_length": 0
+      }
+    },
+    {
+      "rank": 2,
+      "code": "301153",
+      "name": "中科江南",
+      "zt_date": "2026-12-03",
+      "added_date": "2026-12-03",
+      "ref_price": 20.71,
+      "current_price": 18.89,
+      "drop_pct": -8.79,
+      "total_score": 68.0,
+      "event_impact": 0.0,
+      "adjusted_score": 54.0,
+      "recommendation": "WATCH",
+      "factors": {
+        "pullback": {
+          "name": "回撤幅度",
+          "score": 10,
+          "weight": 0.14,
+          "detail": "回撤8.8%，略超目标区间，仍在可接受范围",
+          "passed": true
+        },
+        "volume_trend": {
+          "name": "量能趋势",
+          "score": 5.0,
+          "weight": 0.11,
+          "detail": "历史数据不足(需6日)",
+          "passed": true
+        },
+        "ma_alignment": {
+          "name": "均线多头",
+          "score": 5.0,
+          "weight": 0.11,
+          "detail": "历史数据不足(需20日)",
+          "passed": true
+        },
+        "strength": {
+          "name": "强势确认",
+          "score": 5.0,
+          "weight": 0.1,
+          "detail": "无当日行情数据",
+          "passed": true
+        },
+        "entry_point": {
+          "name": "尾盘买点",
+          "score": 5.0,
+          "weight": 0.1,
+          "detail": "无当日行情数据",
+          "passed": true
+        },
+        "market_cap": {
+          "name": "流通市值",
+          "score": 10.0,
+          "weight": 0.1,
+          "detail": "流通市值63亿，典型中小盘，弹性佳",
+          "passed": true
+        },
+        "volume_ratio": {
+          "name": "量比",
+          "score": 10,
+          "weight": 0.08,
+          "detail": "量比=1.5，偏低但尚可",
+          "passed": true
+        },
+        "turnover": {
+          "name": "换手率",
+          "score": 10.0,
+          "weight": 0.07,
+          "detail": "换手率=6.2%，温和放量，理想区间",
+          "passed": true
+        },
+        "pe": {
+          "name": "市盈率",
+          "score": 2.0,
+          "weight": 0.08,
+          "detail": "PE=43.3，接近上限50",
+          "passed": true
+        },
+        "zt_quality": {
+          "name": "涨停质量",
+          "score": 6.5,
+          "weight": 0.06,
+          "detail": "封板13:59，午后封板; 炸板0次，未超过配置上限; 30天内1次涨停",
+          "passed": true
+        },
+        "event_bonus": {
+          "name": "事件驱动加分",
+          "score": 0.0,
+          "weight": 0.0,
+          "detail": "无关联事件",
+          "passed": true
+        },
+        "principal_capital": {
+          "name": "主力资金",
+          "score": 5.0,
+          "weight": 0.05,
+          "detail": "资金流数据缺失，给中性分",
+          "passed": true
+        }
+      },
+      "price_history": [],
+      "audit": {
+        "code": "301153",
+        "name": "中科江南",
+        "audit_status": "fail",
+        "fail_count": 1,
+        "warn_count": 0,
+        "pass_count": 4,
+        "original_rec": "BUY",
+        "adjusted_rec": "WATCH",
+        "downgraded": true,
+        "validations": [
+          {
+            "name": "价格校验",
+            "status": "pass",
+            "detail": "现价18.89在合理范围"
+          },
+          {
+            "name": "封板时间",
+            "status": "pass",
+            "detail": "封板时间13:59有效"
+          },
+          {
+            "name": "数据完整性",
+            "status": "fail",
+            "detail": "K线数据完全缺失，均线/量能/回撤因子均不可信"
+          },
+          {
+            "name": "回撤校验",
+            "status": "pass",
+            "detail": "参考价回撤-8.79%验证一致"
+          },
+          {
+            "name": "财务校验",
+            "status": "pass",
+            "detail": "PE=43.3, 量比=1.48, 换手率=6.16%"
+          }
+        ]
+      },
+      "risk_override": null,
+      "evidence": {
+        "entry_reason": "watchlist_drawdown",
+        "zt_date": "2026-12-03",
+        "added_date": "2026-12-03",
+        "quote_source": "live",
+        "quote_fetched_at": "2026-12-29T23:46:16.572501+08:00",
         "zt_source": "live",
         "zt_fetched_at": "2026-12-29T01:41:15.737144+08:00",
         "index_fetched_at": "2026-12-29T01:41:15.095365+08:00",
@@ -809,25 +960,26 @@
         "key": "national_team",
         "ok": true,
         "stable": true,
-        "consecutive_successes": 9,
+        "consecutive_successes": 10,
         "required_successes": 3,
         "max_age_hours": 72,
-        "updated_at": "2026-12-29T01:41:12.042530+08:00",
-        "last_success_at": "2026-12-29T01:41:11.899767+08:00",
+        "updated_at": "2026-12-29T23:45:25.842799+08:00",
+        "last_success_at": "2026-12-29T23:45:25.689654+08:00",
         "last_failure_at": null,
         "source_status": {
           "source": "东方财富股东分析",
           "source_url": "https://data.eastmoney.com/gdfx/HoldingAnalyse.html",
-          "fetched_at": "2026-12-29T01:41:11.899767+08:00",
+          "fetched_at": "2026-12-29T23:45:25.689654+08:00",
           "errors": [],
           "note": "证金/汇金按精确股东名过滤，社保基金按东方财富股东类型过滤"
         },
         "data": {
           "record_count": 240,
           "holding_count": 240,
-          "change_count": 151,
-          "event_count": 71,
+          "change_count": 148,
+          "event_count": 69,
           "periods": [
+            "2026-12-28",
             "2026-12-22",
             "2026-12-21",
             "2026-12-17",
@@ -869,21 +1021,21 @@
         "ready_for_promotion": true
       }
     },
-    "updated_at": "2026-12-29T01:41:12.049540+08:00"
+    "updated_at": "2026-12-29T23:45:25.850711+08:00"
   },
   "watchlist_drawdown_summary": {
     "status_counts": {
-      "active": 330,
+      "active": 319,
       "recommended": 1,
-      "expired": 2374,
-      "waiting": 104,
+      "expired": 2348,
+      "waiting": 146,
       "unknown": 0
     },
     "items": [
       {
         "code": "002918",
         "status": "active",
-        "drop_pct": -14.86
+        "drop_pct": -13.46
       },
       {
         "code": "300449",
@@ -938,7 +1090,7 @@
       {
         "code": "605006",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 3.26
       },
       {
         "code": "600683",
@@ -953,7 +1105,7 @@
       {
         "code": "603738",
         "status": "active",
-        "drop_pct": -23.33
+        "drop_pct": -21.29
       },
       {
         "code": "300302",
@@ -978,7 +1130,7 @@
       {
         "code": "600234",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 0.06
       },
       {
         "code": "002975",
@@ -1018,7 +1170,7 @@
       {
         "code": "001259",
         "status": "active",
-        "drop_pct": -24.44
+        "drop_pct": -17.9
       },
       {
         "code": "688350",
@@ -1032,8 +1184,8 @@
       },
       {
         "code": "605255",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600078",
@@ -1078,12 +1230,12 @@
       {
         "code": "605186",
         "status": "active",
-        "drop_pct": -14.17
+        "drop_pct": -13.34
       },
       {
         "code": "600854",
         "status": "active",
-        "drop_pct": -13.85
+        "drop_pct": -13.63
       },
       {
         "code": "600769",
@@ -1138,7 +1290,7 @@
       {
         "code": "000062",
         "status": "active",
-        "drop_pct": -24.84
+        "drop_pct": -24.22
       },
       {
         "code": "600601",
@@ -1148,7 +1300,7 @@
       {
         "code": "600198",
         "status": "active",
-        "drop_pct": -17.1
+        "drop_pct": -11.99
       },
       {
         "code": "600584",
@@ -1222,8 +1374,8 @@
       },
       {
         "code": "002396",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "001211",
@@ -1238,7 +1390,7 @@
       {
         "code": "688146",
         "status": "active",
-        "drop_pct": -35.89
+        "drop_pct": -35.08
       },
       {
         "code": "301188",
@@ -1263,7 +1415,7 @@
       {
         "code": "600396",
         "status": "active",
-        "drop_pct": -20.49
+        "drop_pct": -24.46
       },
       {
         "code": "002718",
@@ -1288,7 +1440,7 @@
       {
         "code": "002971",
         "status": "active",
-        "drop_pct": -23.32
+        "drop_pct": -23.21
       },
       {
         "code": "000029",
@@ -1302,8 +1454,8 @@
       },
       {
         "code": "601858",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "688603",
@@ -1338,7 +1490,7 @@
       {
         "code": "002281",
         "status": "active",
-        "drop_pct": -23.38
+        "drop_pct": -22.38
       },
       {
         "code": "300959",
@@ -1352,8 +1504,8 @@
       },
       {
         "code": "603052",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603037",
@@ -1398,7 +1550,7 @@
       {
         "code": "002522",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 3.24
       },
       {
         "code": "603211",
@@ -1458,7 +1610,7 @@
       {
         "code": "603895",
         "status": "active",
-        "drop_pct": -11.05
+        "drop_pct": -11.27
       },
       {
         "code": "002498",
@@ -1473,7 +1625,7 @@
       {
         "code": "600719",
         "status": "active",
-        "drop_pct": -21.71
+        "drop_pct": -24.63
       },
       {
         "code": "603186",
@@ -1498,7 +1650,7 @@
       {
         "code": "605198",
         "status": "active",
-        "drop_pct": -18.4
+        "drop_pct": -18.36
       },
       {
         "code": "002190",
@@ -1523,7 +1675,7 @@
       {
         "code": "603203",
         "status": "active",
-        "drop_pct": -14.46
+        "drop_pct": -14.39
       },
       {
         "code": "300004",
@@ -1543,7 +1695,7 @@
       {
         "code": "002915",
         "status": "active",
-        "drop_pct": -7.44
+        "drop_pct": -5.63
       },
       {
         "code": "603779",
@@ -1553,7 +1705,7 @@
       {
         "code": "601678",
         "status": "active",
-        "drop_pct": -6.25
+        "drop_pct": -6.47
       },
       {
         "code": "603505",
@@ -1568,7 +1720,7 @@
       {
         "code": "002407",
         "status": "active",
-        "drop_pct": -20.18
+        "drop_pct": -21.57
       },
       {
         "code": "300721",
@@ -1608,7 +1760,7 @@
       {
         "code": "600510",
         "status": "active",
-        "drop_pct": -9.92
+        "drop_pct": -8.54
       },
       {
         "code": "603082",
@@ -1677,8 +1829,8 @@
       },
       {
         "code": "603370",
-        "status": "active",
-        "drop_pct": -23.15
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603248",
@@ -1688,7 +1840,7 @@
       {
         "code": "002979",
         "status": "active",
-        "drop_pct": -2.82
+        "drop_pct": -0.75
       },
       {
         "code": "002729",
@@ -1698,7 +1850,7 @@
       {
         "code": "002031",
         "status": "active",
-        "drop_pct": -18.13
+        "drop_pct": -17.59
       },
       {
         "code": "600081",
@@ -1718,7 +1870,7 @@
       {
         "code": "603677",
         "status": "active",
-        "drop_pct": -13.96
+        "drop_pct": -12.14
       },
       {
         "code": "301696",
@@ -1738,7 +1890,7 @@
       {
         "code": "603040",
         "status": "active",
-        "drop_pct": -11.63
+        "drop_pct": -10.85
       },
       {
         "code": "600578",
@@ -1788,7 +1940,7 @@
       {
         "code": "000417",
         "status": "active",
-        "drop_pct": -11.65
+        "drop_pct": -9.87
       },
       {
         "code": "300657",
@@ -1803,12 +1955,12 @@
       {
         "code": "603360",
         "status": "active",
-        "drop_pct": -14.24
+        "drop_pct": -14.32
       },
       {
         "code": "600850",
         "status": "active",
-        "drop_pct": -4.6
+        "drop_pct": -0.06
       },
       {
         "code": "000685",
@@ -1873,7 +2025,7 @@
       {
         "code": "600996",
         "status": "active",
-        "drop_pct": -15.81
+        "drop_pct": -15.63
       },
       {
         "code": "605123",
@@ -1897,8 +2049,8 @@
       },
       {
         "code": "603115",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -3.18
       },
       {
         "code": "000988",
@@ -1933,12 +2085,12 @@
       {
         "code": "600903",
         "status": "active",
-        "drop_pct": -11.38
+        "drop_pct": -12.03
       },
       {
         "code": "603206",
         "status": "active",
-        "drop_pct": -31.62
+        "drop_pct": -30.27
       },
       {
         "code": "603601",
@@ -1953,7 +2105,7 @@
       {
         "code": "603316",
         "status": "active",
-        "drop_pct": -23.46
+        "drop_pct": -21.79
       },
       {
         "code": "000571",
@@ -1988,7 +2140,7 @@
       {
         "code": "002888",
         "status": "active",
-        "drop_pct": -17.77
+        "drop_pct": -16.14
       },
       {
         "code": "301313",
@@ -2017,8 +2169,8 @@
       },
       {
         "code": "600446",
-        "status": "active",
-        "drop_pct": -1.56
+        "status": "waiting",
+        "drop_pct": 0.68
       },
       {
         "code": "603859",
@@ -2053,7 +2205,7 @@
       {
         "code": "002881",
         "status": "active",
-        "drop_pct": -15.33
+        "drop_pct": -14.56
       },
       {
         "code": "600183",
@@ -2078,7 +2230,7 @@
       {
         "code": "600500",
         "status": "active",
-        "drop_pct": -15.05
+        "drop_pct": -16.9
       },
       {
         "code": "688811",
@@ -2123,12 +2275,12 @@
       {
         "code": "605488",
         "status": "active",
-        "drop_pct": -14.1
+        "drop_pct": -15.34
       },
       {
         "code": "000586",
         "status": "active",
-        "drop_pct": -29.06
+        "drop_pct": -26.96
       },
       {
         "code": "002173",
@@ -2173,7 +2325,7 @@
       {
         "code": "603608",
         "status": "waiting",
-        "drop_pct": 12.64
+        "drop_pct": 19.7
       },
       {
         "code": "603636",
@@ -2208,7 +2360,7 @@
       {
         "code": "300608",
         "status": "active",
-        "drop_pct": -25.12
+        "drop_pct": -21.47
       },
       {
         "code": "601929",
@@ -2223,7 +2375,7 @@
       {
         "code": "603178",
         "status": "active",
-        "drop_pct": -17.45
+        "drop_pct": -14.86
       },
       {
         "code": "600021",
@@ -2248,7 +2400,7 @@
       {
         "code": "603823",
         "status": "active",
-        "drop_pct": -25.97
+        "drop_pct": -25.27
       },
       {
         "code": "603999",
@@ -2293,7 +2445,7 @@
       {
         "code": "603163",
         "status": "active",
-        "drop_pct": -17.97
+        "drop_pct": -15.7
       },
       {
         "code": "605376",
@@ -2317,8 +2469,8 @@
       },
       {
         "code": "605288",
-        "status": "active",
-        "drop_pct": -13.33
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600353",
@@ -2328,12 +2480,12 @@
       {
         "code": "002246",
         "status": "active",
-        "drop_pct": -21.02
+        "drop_pct": -19.85
       },
       {
         "code": "000026",
-        "status": "active",
-        "drop_pct": -1.55
+        "status": "waiting",
+        "drop_pct": 2.58
       },
       {
         "code": "001896",
@@ -2362,13 +2514,13 @@
       },
       {
         "code": "001326",
-        "status": "active",
-        "drop_pct": -1.24
+        "status": "waiting",
+        "drop_pct": 2.44
       },
       {
         "code": "002226",
         "status": "active",
-        "drop_pct": -29.49
+        "drop_pct": -29.62
       },
       {
         "code": "600246",
@@ -2433,7 +2585,7 @@
       {
         "code": "603108",
         "status": "active",
-        "drop_pct": -14.91
+        "drop_pct": -11.93
       },
       {
         "code": "603083",
@@ -2498,12 +2650,12 @@
       {
         "code": "600611",
         "status": "active",
-        "drop_pct": -8.85
+        "drop_pct": -8.61
       },
       {
         "code": "000716",
         "status": "active",
-        "drop_pct": -21.47
+        "drop_pct": -21.17
       },
       {
         "code": "603005",
@@ -2543,12 +2695,12 @@
       {
         "code": "600895",
         "status": "active",
-        "drop_pct": -8.98
+        "drop_pct": -9.52
       },
       {
         "code": "003004",
-        "status": "active",
-        "drop_pct": -15.79
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "000859",
@@ -2558,7 +2710,7 @@
       {
         "code": "603919",
         "status": "active",
-        "drop_pct": -7.5
+        "drop_pct": -5.64
       },
       {
         "code": "301020",
@@ -2572,18 +2724,18 @@
       },
       {
         "code": "002072",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "000695",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -0.67
       },
       {
         "code": "000890",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -1.85
       },
       {
         "code": "600962",
@@ -2602,8 +2754,8 @@
       },
       {
         "code": "002126",
-        "status": "active",
-        "drop_pct": -3.64
+        "status": "waiting",
+        "drop_pct": 3.03
       },
       {
         "code": "600615",
@@ -2623,7 +2775,7 @@
       {
         "code": "002645",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 2.08
       },
       {
         "code": "001266",
@@ -2637,8 +2789,8 @@
       },
       {
         "code": "003036",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -3.01
       },
       {
         "code": "688323",
@@ -2668,7 +2820,7 @@
       {
         "code": "000536",
         "status": "active",
-        "drop_pct": -31.23
+        "drop_pct": -30.98
       },
       {
         "code": "002952",
@@ -2728,7 +2880,7 @@
       {
         "code": "600156",
         "status": "active",
-        "drop_pct": -44.33
+        "drop_pct": -43.66
       },
       {
         "code": "002920",
@@ -2738,7 +2890,7 @@
       {
         "code": "003007",
         "status": "active",
-        "drop_pct": -23.86
+        "drop_pct": -22.68
       },
       {
         "code": "603127",
@@ -2778,7 +2930,7 @@
       {
         "code": "603232",
         "status": "waiting",
-        "drop_pct": 3.57
+        "drop_pct": 7.8
       },
       {
         "code": "601992",
@@ -2802,8 +2954,8 @@
       },
       {
         "code": "603256",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -3.04
       },
       {
         "code": "600539",
@@ -2913,12 +3065,12 @@
       {
         "code": "002432",
         "status": "active",
-        "drop_pct": -12.64
+        "drop_pct": -11.73
       },
       {
         "code": "603976",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 5.95
       },
       {
         "code": "603867",
@@ -2958,7 +3110,7 @@
       {
         "code": "002046",
         "status": "active",
-        "drop_pct": -19.67
+        "drop_pct": -19.36
       },
       {
         "code": "002859",
@@ -3008,7 +3160,7 @@
       {
         "code": "000818",
         "status": "active",
-        "drop_pct": -21.27
+        "drop_pct": -20.56
       },
       {
         "code": "301362",
@@ -3118,7 +3270,7 @@
       {
         "code": "000409",
         "status": "active",
-        "drop_pct": -14.12
+        "drop_pct": -10.21
       },
       {
         "code": "300275",
@@ -3153,7 +3305,7 @@
       {
         "code": "002012",
         "status": "waiting",
-        "drop_pct": 3.33
+        "drop_pct": 1.05
       },
       {
         "code": "600637",
@@ -3163,7 +3315,7 @@
       {
         "code": "002693",
         "status": "waiting",
-        "drop_pct": 2.1
+        "drop_pct": 1.24
       },
       {
         "code": "002947",
@@ -3172,8 +3324,8 @@
       },
       {
         "code": "002735",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002976",
@@ -3203,7 +3355,7 @@
       {
         "code": "605566",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 8.22
       },
       {
         "code": "600395",
@@ -3213,7 +3365,7 @@
       {
         "code": "002674",
         "status": "active",
-        "drop_pct": -11.31
+        "drop_pct": -5.48
       },
       {
         "code": "600603",
@@ -3233,7 +3385,7 @@
       {
         "code": "600592",
         "status": "active",
-        "drop_pct": -6.16
+        "drop_pct": -2.55
       },
       {
         "code": "000980",
@@ -3248,7 +3400,7 @@
       {
         "code": "600376",
         "status": "active",
-        "drop_pct": -18.94
+        "drop_pct": -20.81
       },
       {
         "code": "600726",
@@ -3268,7 +3420,7 @@
       {
         "code": "002388",
         "status": "active",
-        "drop_pct": -30.1
+        "drop_pct": -29.61
       },
       {
         "code": "300196",
@@ -3328,7 +3480,7 @@
       {
         "code": "000564",
         "status": "active",
-        "drop_pct": -18.31
+        "drop_pct": -26.76
       },
       {
         "code": "600851",
@@ -3337,8 +3489,8 @@
       },
       {
         "code": "300779",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603010",
@@ -3358,7 +3510,7 @@
       {
         "code": "603956",
         "status": "active",
-        "drop_pct": -6.53
+        "drop_pct": -9.14
       },
       {
         "code": "300626",
@@ -3467,8 +3619,8 @@
       },
       {
         "code": "002579",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -0.07
       },
       {
         "code": "000506",
@@ -3493,7 +3645,7 @@
       {
         "code": "600378",
         "status": "active",
-        "drop_pct": -19.56
+        "drop_pct": -18.91
       },
       {
         "code": "001257",
@@ -3608,7 +3760,7 @@
       {
         "code": "605289",
         "status": "active",
-        "drop_pct": -19.27
+        "drop_pct": -20.62
       },
       {
         "code": "603538",
@@ -3638,12 +3790,12 @@
       {
         "code": "603335",
         "status": "active",
-        "drop_pct": -6.93
+        "drop_pct": -8.11
       },
       {
         "code": "603578",
         "status": "active",
-        "drop_pct": -18.67
+        "drop_pct": -21.66
       },
       {
         "code": "600589",
@@ -3718,7 +3870,7 @@
       {
         "code": "000068",
         "status": "active",
-        "drop_pct": -11.64
+        "drop_pct": -12.33
       },
       {
         "code": "601588",
@@ -3763,7 +3915,7 @@
       {
         "code": "002878",
         "status": "active",
-        "drop_pct": -17.28
+        "drop_pct": -16.14
       },
       {
         "code": "002639",
@@ -3803,7 +3955,7 @@
       {
         "code": "603977",
         "status": "active",
-        "drop_pct": -15.15
+        "drop_pct": -15.06
       },
       {
         "code": "688172",
@@ -3818,7 +3970,7 @@
       {
         "code": "000628",
         "status": "active",
-        "drop_pct": -7.29
+        "drop_pct": -6.98
       },
       {
         "code": "002636",
@@ -3848,7 +4000,7 @@
       {
         "code": "603955",
         "status": "active",
-        "drop_pct": -16.82
+        "drop_pct": -17.77
       },
       {
         "code": "300489",
@@ -4088,7 +4240,7 @@
       {
         "code": "600797",
         "status": "active",
-        "drop_pct": -27.94
+        "drop_pct": -24.44
       },
       {
         "code": "001210",
@@ -4113,12 +4265,12 @@
       {
         "code": "002235",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 0.63
       },
       {
         "code": "600152",
         "status": "active",
-        "drop_pct": -0.28
+        "drop_pct": -3.82
       },
       {
         "code": "000048",
@@ -4138,7 +4290,7 @@
       {
         "code": "603171",
         "status": "active",
-        "drop_pct": -4.62
+        "drop_pct": -3.39
       },
       {
         "code": "002830",
@@ -4157,8 +4309,8 @@
       },
       {
         "code": "002474",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -0.43
       },
       {
         "code": "603341",
@@ -4238,7 +4390,7 @@
       {
         "code": "002527",
         "status": "active",
-        "drop_pct": -4.14
+        "drop_pct": -0.36
       },
       {
         "code": "000626",
@@ -4257,8 +4409,8 @@
       },
       {
         "code": "002657",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002955",
@@ -4273,7 +4425,7 @@
       {
         "code": "603138",
         "status": "waiting",
-        "drop_pct": 1.33
+        "drop_pct": 8.86
       },
       {
         "code": "600463",
@@ -4342,8 +4494,8 @@
       },
       {
         "code": "605398",
-        "status": "active",
-        "drop_pct": -16.8
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600588",
@@ -4368,7 +4520,7 @@
       {
         "code": "603039",
         "status": "active",
-        "drop_pct": -5.4
+        "drop_pct": -4.62
       },
       {
         "code": "002068",
@@ -4383,7 +4535,7 @@
       {
         "code": "003030",
         "status": "active",
-        "drop_pct": -8.35
+        "drop_pct": -7.82
       },
       {
         "code": "603877",
@@ -4433,7 +4585,7 @@
       {
         "code": "002099",
         "status": "active",
-        "drop_pct": -10.87
+        "drop_pct": -12.11
       },
       {
         "code": "688079",
@@ -4443,7 +4595,7 @@
       {
         "code": "000700",
         "status": "active",
-        "drop_pct": -7.88
+        "drop_pct": -4.15
       },
       {
         "code": "301419",
@@ -4523,7 +4675,7 @@
       {
         "code": "600105",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 0.92
       },
       {
         "code": "002384",
@@ -4533,7 +4685,7 @@
       {
         "code": "002903",
         "status": "waiting",
-        "drop_pct": 5.34
+        "drop_pct": 4.21
       },
       {
         "code": "600362",
@@ -4553,7 +4705,7 @@
       {
         "code": "600114",
         "status": "active",
-        "drop_pct": -7.67
+        "drop_pct": -4.46
       },
       {
         "code": "301366",
@@ -4578,7 +4730,7 @@
       {
         "code": "002119",
         "status": "active",
-        "drop_pct": -7.48
+        "drop_pct": -8.35
       },
       {
         "code": "603120",
@@ -4598,17 +4750,17 @@
       {
         "code": "001223",
         "status": "waiting",
-        "drop_pct": 8.56
+        "drop_pct": 8.38
       },
       {
         "code": "600103",
         "status": "active",
-        "drop_pct": -7.14
+        "drop_pct": -6.0
       },
       {
         "code": "603135",
         "status": "active",
-        "drop_pct": -8.57
+        "drop_pct": -3.85
       },
       {
         "code": "002171",
@@ -4633,7 +4785,7 @@
       {
         "code": "603119",
         "status": "active",
-        "drop_pct": -4.15
+        "drop_pct": -4.26
       },
       {
         "code": "002875",
@@ -4733,7 +4885,7 @@
       {
         "code": "001278",
         "status": "active",
-        "drop_pct": -15.62
+        "drop_pct": -15.89
       },
       {
         "code": "300516",
@@ -4743,22 +4895,22 @@
       {
         "code": "605018",
         "status": "active",
-        "drop_pct": -18.38
+        "drop_pct": -12.71
       },
       {
         "code": "000881",
         "status": "active",
-        "drop_pct": -6.4
+        "drop_pct": -3.92
       },
       {
         "code": "603065",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "001212",
         "status": "active",
-        "drop_pct": -13.83
+        "drop_pct": -14.74
       },
       {
         "code": "600791",
@@ -4778,12 +4930,12 @@
       {
         "code": "600505",
         "status": "active",
-        "drop_pct": -10.11
+        "drop_pct": -9.45
       },
       {
         "code": "603109",
         "status": "active",
-        "drop_pct": -8.82
+        "drop_pct": -12.44
       },
       {
         "code": "603886",
@@ -4807,8 +4959,8 @@
       },
       {
         "code": "600868",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -3.46
       },
       {
         "code": "002213",
@@ -4873,7 +5025,7 @@
       {
         "code": "600293",
         "status": "waiting",
-        "drop_pct": 1.5
+        "drop_pct": 3.0
       },
       {
         "code": "002353",
@@ -4913,7 +5065,7 @@
       {
         "code": "003043",
         "status": "waiting",
-        "drop_pct": 8.71
+        "drop_pct": 4.58
       },
       {
         "code": "603903",
@@ -4992,8 +5144,8 @@
       },
       {
         "code": "600776",
-        "status": "active",
-        "drop_pct": -0.25
+        "status": "waiting",
+        "drop_pct": 2.71
       },
       {
         "code": "002387",
@@ -5003,7 +5155,7 @@
       {
         "code": "000668",
         "status": "waiting",
-        "drop_pct": 6.53
+        "drop_pct": 5.26
       },
       {
         "code": "600552",
@@ -5092,8 +5244,8 @@
       },
       {
         "code": "002708",
-        "status": "active",
-        "drop_pct": -6.44
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002960",
@@ -5117,8 +5269,8 @@
       },
       {
         "code": "603166",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002786",
@@ -5142,8 +5294,8 @@
       },
       {
         "code": "603270",
-        "status": "active",
-        "drop_pct": -1.14
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600881",
@@ -5202,18 +5354,18 @@
       },
       {
         "code": "002164",
-        "status": "active",
-        "drop_pct": -5.37
+        "status": "waiting",
+        "drop_pct": 1.41
       },
       {
         "code": "001317",
         "status": "active",
-        "drop_pct": -16.26
+        "drop_pct": -17.93
       },
       {
         "code": "600721",
         "status": "active",
-        "drop_pct": -4.88
+        "drop_pct": -3.44
       },
       {
         "code": "301195",
@@ -5288,12 +5440,12 @@
       {
         "code": "600579",
         "status": "active",
-        "drop_pct": -3.57
+        "drop_pct": -0.96
       },
       {
         "code": "002583",
-        "status": "active",
-        "drop_pct": -19.86
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002676",
@@ -5318,7 +5470,7 @@
       {
         "code": "000158",
         "status": "active",
-        "drop_pct": -30.68
+        "drop_pct": -29.65
       },
       {
         "code": "301428",
@@ -5343,7 +5495,7 @@
       {
         "code": "002584",
         "status": "waiting",
-        "drop_pct": 2.03
+        "drop_pct": 0.72
       },
       {
         "code": "600682",
@@ -5363,7 +5515,7 @@
       {
         "code": "003026",
         "status": "active",
-        "drop_pct": -6.82
+        "drop_pct": -10.06
       },
       {
         "code": "688368",
@@ -5447,8 +5599,8 @@
       },
       {
         "code": "002048",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "300656",
@@ -5497,8 +5649,8 @@
       },
       {
         "code": "600058",
-        "status": "waiting",
-        "drop_pct": 0.48
+        "status": "active",
+        "drop_pct": -1.32
       },
       {
         "code": "002165",
@@ -5538,7 +5690,7 @@
       {
         "code": "002261",
         "status": "active",
-        "drop_pct": -26.64
+        "drop_pct": -25.21
       },
       {
         "code": "600573",
@@ -5593,7 +5745,7 @@
       {
         "code": "001332",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 4.28
       },
       {
         "code": "688485",
@@ -5638,7 +5790,7 @@
       {
         "code": "600470",
         "status": "active",
-        "drop_pct": -16.18
+        "drop_pct": -14.29
       },
       {
         "code": "688167",
@@ -5667,8 +5819,8 @@
       },
       {
         "code": "000032",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600108",
@@ -5723,12 +5875,12 @@
       {
         "code": "600722",
         "status": "active",
-        "drop_pct": -27.36
+        "drop_pct": -26.35
       },
       {
         "code": "603399",
         "status": "active",
-        "drop_pct": -11.73
+        "drop_pct": -13.69
       },
       {
         "code": "000688",
@@ -5748,7 +5900,7 @@
       {
         "code": "002549",
         "status": "active",
-        "drop_pct": -19.37
+        "drop_pct": -18.49
       },
       {
         "code": "603355",
@@ -5797,8 +5949,8 @@
       },
       {
         "code": "002935",
-        "status": "active",
-        "drop_pct": -4.64
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603519",
@@ -5808,7 +5960,7 @@
       {
         "code": "600391",
         "status": "waiting",
-        "drop_pct": 3.13
+        "drop_pct": 3.48
       },
       {
         "code": "300581",
@@ -5853,7 +6005,7 @@
       {
         "code": "002969",
         "status": "active",
-        "drop_pct": -4.29
+        "drop_pct": -10.01
       },
       {
         "code": "001330",
@@ -5982,8 +6134,8 @@
       },
       {
         "code": "002882",
-        "status": "waiting",
-        "drop_pct": 2.05
+        "status": "active",
+        "drop_pct": -0.1
       },
       {
         "code": "001206",
@@ -6028,7 +6180,7 @@
       {
         "code": "600375",
         "status": "active",
-        "drop_pct": -17.41
+        "drop_pct": -16.46
       },
       {
         "code": "601022",
@@ -6058,12 +6210,12 @@
       {
         "code": "000545",
         "status": "active",
-        "drop_pct": -20.0
+        "drop_pct": -21.36
       },
       {
         "code": "002021",
         "status": "active",
-        "drop_pct": -4.41
+        "drop_pct": -3.52
       },
       {
         "code": "300588",
@@ -6218,7 +6370,7 @@
       {
         "code": "000593",
         "status": "active",
-        "drop_pct": -6.53
+        "drop_pct": -5.75
       },
       {
         "code": "600549",
@@ -6248,7 +6400,7 @@
       {
         "code": "002364",
         "status": "active",
-        "drop_pct": -18.65
+        "drop_pct": -17.96
       },
       {
         "code": "002335",
@@ -6288,7 +6440,7 @@
       {
         "code": "000736",
         "status": "active",
-        "drop_pct": -17.58
+        "drop_pct": -18.95
       },
       {
         "code": "300780",
@@ -6328,7 +6480,7 @@
       {
         "code": "600392",
         "status": "waiting",
-        "drop_pct": 4.41
+        "drop_pct": 5.3
       },
       {
         "code": "605166",
@@ -6352,8 +6504,8 @@
       },
       {
         "code": "002989",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603721",
@@ -6362,8 +6514,8 @@
       },
       {
         "code": "603196",
-        "status": "waiting",
-        "drop_pct": 2.56
+        "status": "active",
+        "drop_pct": -0.55
       },
       {
         "code": "601020",
@@ -6378,7 +6530,7 @@
       {
         "code": "002058",
         "status": "waiting",
-        "drop_pct": 8.79
+        "drop_pct": 4.56
       },
       {
         "code": "300145",
@@ -6423,7 +6575,7 @@
       {
         "code": "002436",
         "status": "active",
-        "drop_pct": -23.11
+        "drop_pct": -20.91
       },
       {
         "code": "301055",
@@ -6463,12 +6615,12 @@
       {
         "code": "688635",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 4.96
       },
       {
         "code": "000034",
         "status": "active",
-        "drop_pct": -19.91
+        "drop_pct": -17.27
       },
       {
         "code": "688484",
@@ -6498,7 +6650,7 @@
       {
         "code": "603261",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 7.27
       },
       {
         "code": "300735",
@@ -6533,7 +6685,7 @@
       {
         "code": "603637",
         "status": "active",
-        "drop_pct": -14.03
+        "drop_pct": -13.57
       },
       {
         "code": "002201",
@@ -6548,7 +6700,7 @@
       {
         "code": "001339",
         "status": "waiting",
-        "drop_pct": 1.07
+        "drop_pct": 6.15
       },
       {
         "code": "002828",
@@ -6573,7 +6725,7 @@
       {
         "code": "603880",
         "status": "active",
-        "drop_pct": -18.59
+        "drop_pct": -18.37
       },
       {
         "code": "300386",
@@ -6708,7 +6860,7 @@
       {
         "code": "001296",
         "status": "active",
-        "drop_pct": -4.84
+        "drop_pct": -2.95
       },
       {
         "code": "603313",
@@ -6718,7 +6870,7 @@
       {
         "code": "002317",
         "status": "waiting",
-        "drop_pct": 1.08
+        "drop_pct": 2.07
       },
       {
         "code": "300166",
@@ -6747,8 +6899,8 @@
       },
       {
         "code": "603496",
-        "status": "active",
-        "drop_pct": -13.85
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002950",
@@ -6848,7 +7000,7 @@
       {
         "code": "603906",
         "status": "waiting",
-        "drop_pct": 6.91
+        "drop_pct": 3.96
       },
       {
         "code": "600352",
@@ -6958,7 +7110,7 @@
       {
         "code": "002258",
         "status": "active",
-        "drop_pct": -2.14
+        "drop_pct": -3.25
       },
       {
         "code": "601519",
@@ -7003,7 +7155,7 @@
       {
         "code": "000566",
         "status": "active",
-        "drop_pct": -16.14
+        "drop_pct": -15.87
       },
       {
         "code": "000756",
@@ -7028,7 +7180,7 @@
       {
         "code": "603106",
         "status": "active",
-        "drop_pct": -2.84
+        "drop_pct": -1.08
       },
       {
         "code": "000551",
@@ -7053,7 +7205,7 @@
       {
         "code": "605118",
         "status": "active",
-        "drop_pct": -17.24
+        "drop_pct": -14.99
       },
       {
         "code": "002370",
@@ -7073,12 +7225,12 @@
       {
         "code": "603122",
         "status": "active",
-        "drop_pct": -6.3
+        "drop_pct": -2.74
       },
       {
         "code": "000691",
         "status": "active",
-        "drop_pct": -21.29
+        "drop_pct": -21.44
       },
       {
         "code": "000042",
@@ -7093,7 +7245,7 @@
       {
         "code": "600171",
         "status": "active",
-        "drop_pct": -18.32
+        "drop_pct": -17.58
       },
       {
         "code": "603863",
@@ -7143,7 +7295,7 @@
       {
         "code": "600793",
         "status": "active",
-        "drop_pct": -3.11
+        "drop_pct": -0.73
       },
       {
         "code": "300961",
@@ -7177,8 +7329,8 @@
       },
       {
         "code": "000908",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -1.93
       },
       {
         "code": "002025",
@@ -7268,7 +7420,7 @@
       {
         "code": "600877",
         "status": "active",
-        "drop_pct": -22.55
+        "drop_pct": -19.64
       },
       {
         "code": "603297",
@@ -7363,7 +7515,7 @@
       {
         "code": "603690",
         "status": "active",
-        "drop_pct": -11.06
+        "drop_pct": -12.8
       },
       {
         "code": "688381",
@@ -7452,8 +7604,8 @@
       },
       {
         "code": "003033",
-        "status": "active",
-        "drop_pct": -11.74
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603722",
@@ -7493,7 +7645,7 @@
       {
         "code": "000521",
         "status": "active",
-        "drop_pct": -14.34
+        "drop_pct": -11.95
       },
       {
         "code": "301520",
@@ -7513,7 +7665,7 @@
       {
         "code": "600468",
         "status": "active",
-        "drop_pct": -4.75
+        "drop_pct": -2.99
       },
       {
         "code": "600363",
@@ -7523,7 +7675,7 @@
       {
         "code": "002255",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 5.1
       },
       {
         "code": "600222",
@@ -7658,7 +7810,7 @@
       {
         "code": "002366",
         "status": "active",
-        "drop_pct": -4.39
+        "drop_pct": -1.46
       },
       {
         "code": "002437",
@@ -7728,7 +7880,7 @@
       {
         "code": "001229",
         "status": "active",
-        "drop_pct": -12.53
+        "drop_pct": -9.22
       },
       {
         "code": "301528",
@@ -7843,7 +7995,7 @@
       {
         "code": "300270",
         "status": "active",
-        "drop_pct": -20.41
+        "drop_pct": -16.56
       },
       {
         "code": "603985",
@@ -7883,7 +8035,7 @@
       {
         "code": "001358",
         "status": "active",
-        "drop_pct": -31.64
+        "drop_pct": -31.06
       },
       {
         "code": "002402",
@@ -7903,12 +8055,12 @@
       {
         "code": "300518",
         "status": "active",
-        "drop_pct": -31.88
+        "drop_pct": -30.81
       },
       {
         "code": "603728",
         "status": "active",
-        "drop_pct": -2.78
+        "drop_pct": -4.11
       },
       {
         "code": "300321",
@@ -7943,12 +8095,12 @@
       {
         "code": "002472",
         "status": "active",
-        "drop_pct": -2.36
+        "drop_pct": -1.09
       },
       {
         "code": "301513",
         "status": "waiting",
-        "drop_pct": 18.97
+        "drop_pct": 16.91
       },
       {
         "code": "603577",
@@ -7958,7 +8110,7 @@
       {
         "code": "603662",
         "status": "active",
-        "drop_pct": -8.83
+        "drop_pct": -8.63
       },
       {
         "code": "688589",
@@ -8018,7 +8170,7 @@
       {
         "code": "002009",
         "status": "active",
-        "drop_pct": -9.53
+        "drop_pct": -8.78
       },
       {
         "code": "688355",
@@ -8068,17 +8220,17 @@
       {
         "code": "002232",
         "status": "waiting",
-        "drop_pct": 0.95
+        "drop_pct": 6.12
       },
       {
         "code": "000795",
         "status": "waiting",
-        "drop_pct": 5.35
+        "drop_pct": 0.0
       },
       {
         "code": "002268",
         "status": "waiting",
-        "drop_pct": 14.14
+        "drop_pct": 21.25
       },
       {
         "code": "688106",
@@ -8288,7 +8440,7 @@
       {
         "code": "600658",
         "status": "active",
-        "drop_pct": -25.52
+        "drop_pct": -22.27
       },
       {
         "code": "002698",
@@ -8377,13 +8529,13 @@
       },
       {
         "code": "603897",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "000572",
         "status": "active",
-        "drop_pct": -25.43
+        "drop_pct": -25.71
       },
       {
         "code": "000592",
@@ -8393,7 +8545,7 @@
       {
         "code": "000955",
         "status": "active",
-        "drop_pct": -20.29
+        "drop_pct": -18.82
       },
       {
         "code": "002250",
@@ -8422,8 +8574,8 @@
       },
       {
         "code": "603926",
-        "status": "active",
-        "drop_pct": -7.36
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600630",
@@ -8463,7 +8615,7 @@
       {
         "code": "603580",
         "status": "active",
-        "drop_pct": -9.25
+        "drop_pct": -10.23
       },
       {
         "code": "000972",
@@ -8483,7 +8635,7 @@
       {
         "code": "603337",
         "status": "active",
-        "drop_pct": -5.34
+        "drop_pct": -0.48
       },
       {
         "code": "603638",
@@ -8538,7 +8690,7 @@
       {
         "code": "002696",
         "status": "active",
-        "drop_pct": -16.41
+        "drop_pct": -13.65
       },
       {
         "code": "300695",
@@ -8558,7 +8710,7 @@
       {
         "code": "002292",
         "status": "active",
-        "drop_pct": -4.45
+        "drop_pct": -1.17
       },
       {
         "code": "000975",
@@ -8658,7 +8810,7 @@
       {
         "code": "603051",
         "status": "active",
-        "drop_pct": -13.37
+        "drop_pct": -13.53
       },
       {
         "code": "600143",
@@ -8683,12 +8835,12 @@
       {
         "code": "003021",
         "status": "active",
-        "drop_pct": -6.25
+        "drop_pct": -6.38
       },
       {
         "code": "603915",
         "status": "active",
-        "drop_pct": -5.05
+        "drop_pct": -3.67
       },
       {
         "code": "301596",
@@ -8723,7 +8875,7 @@
       {
         "code": "002767",
         "status": "active",
-        "drop_pct": -25.4
+        "drop_pct": -22.29
       },
       {
         "code": "688311",
@@ -8768,7 +8920,7 @@
       {
         "code": "002042",
         "status": "active",
-        "drop_pct": -23.26
+        "drop_pct": -22.56
       },
       {
         "code": "001287",
@@ -8803,7 +8955,7 @@
       {
         "code": "603221",
         "status": "active",
-        "drop_pct": -10.02
+        "drop_pct": -3.62
       },
       {
         "code": "600288",
@@ -8822,8 +8974,8 @@
       },
       {
         "code": "600241",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -5.32
       },
       {
         "code": "301317",
@@ -8832,8 +8984,8 @@
       },
       {
         "code": "000066",
-        "status": "active",
-        "drop_pct": -12.06
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "301191",
@@ -8868,7 +9020,7 @@
       {
         "code": "600120",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 0.38
       },
       {
         "code": "000973",
@@ -8878,7 +9030,7 @@
       {
         "code": "001311",
         "status": "active",
-        "drop_pct": -7.66
+        "drop_pct": -5.39
       },
       {
         "code": "603356",
@@ -8913,7 +9065,7 @@
       {
         "code": "001208",
         "status": "active",
-        "drop_pct": -12.14
+        "drop_pct": -9.47
       },
       {
         "code": "600756",
@@ -8938,12 +9090,12 @@
       {
         "code": "002467",
         "status": "active",
-        "drop_pct": -16.91
+        "drop_pct": -17.85
       },
       {
         "code": "603881",
         "status": "active",
-        "drop_pct": -15.68
+        "drop_pct": -13.66
       },
       {
         "code": "600602",
@@ -8963,7 +9115,7 @@
       {
         "code": "002642",
         "status": "active",
-        "drop_pct": -17.71
+        "drop_pct": -18.72
       },
       {
         "code": "300454",
@@ -8988,7 +9140,7 @@
       {
         "code": "002152",
         "status": "active",
-        "drop_pct": -12.88
+        "drop_pct": -9.86
       },
       {
         "code": "600350",
@@ -9017,13 +9169,13 @@
       },
       {
         "code": "002829",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002274",
         "status": "active",
-        "drop_pct": -14.05
+        "drop_pct": -13.65
       },
       {
         "code": "603813",
@@ -9068,7 +9220,7 @@
       {
         "code": "603933",
         "status": "active",
-        "drop_pct": -4.84
+        "drop_pct": -3.67
       },
       {
         "code": "600770",
@@ -9113,17 +9265,17 @@
       {
         "code": "600410",
         "status": "active",
-        "drop_pct": -40.0
+        "drop_pct": -38.18
       },
       {
         "code": "000573",
         "status": "waiting",
-        "drop_pct": 7.85
+        "drop_pct": 17.04
       },
       {
         "code": "002681",
         "status": "active",
-        "drop_pct": -19.04
+        "drop_pct": -27.17
       },
       {
         "code": "002144",
@@ -9258,7 +9410,7 @@
       {
         "code": "600536",
         "status": "active",
-        "drop_pct": -5.92
+        "drop_pct": -2.47
       },
       {
         "code": "001388",
@@ -9468,7 +9620,7 @@
       {
         "code": "600785",
         "status": "active",
-        "drop_pct": -12.86
+        "drop_pct": -11.5
       },
       {
         "code": "002365",
@@ -9533,7 +9685,7 @@
       {
         "code": "603969",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 7.03
       },
       {
         "code": "300231",
@@ -9552,8 +9704,8 @@
       },
       {
         "code": "002045",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -1.33
       },
       {
         "code": "600203",
@@ -9573,7 +9725,7 @@
       {
         "code": "601595",
         "status": "active",
-        "drop_pct": -15.53
+        "drop_pct": -16.19
       },
       {
         "code": "000014",
@@ -9607,8 +9759,8 @@
       },
       {
         "code": "605011",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -2.8
       },
       {
         "code": "000779",
@@ -9673,7 +9825,7 @@
       {
         "code": "301190",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 3.42
       },
       {
         "code": "600985",
@@ -9692,13 +9844,13 @@
       },
       {
         "code": "002197",
-        "status": "active",
-        "drop_pct": -19.75
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002987",
         "status": "waiting",
-        "drop_pct": 2.26
+        "drop_pct": 7.52
       },
       {
         "code": "601038",
@@ -9708,7 +9860,7 @@
       {
         "code": "000555",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 4.24
       },
       {
         "code": "603123",
@@ -9908,7 +10060,7 @@
       {
         "code": "600980",
         "status": "active",
-        "drop_pct": -3.31
+        "drop_pct": -2.81
       },
       {
         "code": "002218",
@@ -9928,7 +10080,7 @@
       {
         "code": "002298",
         "status": "active",
-        "drop_pct": -18.3
+        "drop_pct": -16.34
       },
       {
         "code": "002762",
@@ -9953,7 +10105,7 @@
       {
         "code": "001382",
         "status": "active",
-        "drop_pct": -11.33
+        "drop_pct": -10.1
       },
       {
         "code": "002083",
@@ -9968,7 +10120,7 @@
       {
         "code": "603400",
         "status": "active",
-        "drop_pct": -15.13
+        "drop_pct": -20.2
       },
       {
         "code": "002112",
@@ -10097,8 +10249,8 @@
       },
       {
         "code": "603026",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -2.29
       },
       {
         "code": "300510",
@@ -10113,7 +10265,7 @@
       {
         "code": "002265",
         "status": "active",
-        "drop_pct": -23.67
+        "drop_pct": -21.41
       },
       {
         "code": "300480",
@@ -10193,12 +10345,12 @@
       {
         "code": "002242",
         "status": "active",
-        "drop_pct": -27.09
+        "drop_pct": -29.25
       },
       {
         "code": "688171",
         "status": "waiting",
-        "drop_pct": 4.63
+        "drop_pct": 8.82
       },
       {
         "code": "601789",
@@ -10213,7 +10365,7 @@
       {
         "code": "605108",
         "status": "active",
-        "drop_pct": -17.56
+        "drop_pct": -13.26
       },
       {
         "code": "001248",
@@ -10268,7 +10420,7 @@
       {
         "code": "002889",
         "status": "active",
-        "drop_pct": -9.98
+        "drop_pct": -11.46
       },
       {
         "code": "000045",
@@ -10302,8 +10454,8 @@
       },
       {
         "code": "605179",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002869",
@@ -10353,7 +10505,7 @@
       {
         "code": "002037",
         "status": "active",
-        "drop_pct": -22.69
+        "drop_pct": -21.48
       },
       {
         "code": "300997",
@@ -10373,17 +10525,17 @@
       {
         "code": "603719",
         "status": "waiting",
-        "drop_pct": 3.65
+        "drop_pct": 7.11
       },
       {
         "code": "605188",
-        "status": "active",
-        "drop_pct": -10.39
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "603696",
-        "status": "active",
-        "drop_pct": -6.87
+        "status": "waiting",
+        "drop_pct": 0.13
       },
       {
         "code": "605337",
@@ -10512,8 +10664,8 @@
       },
       {
         "code": "300996",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600712",
@@ -10522,8 +10674,8 @@
       },
       {
         "code": "002702",
-        "status": "active",
-        "drop_pct": -2.9
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600702",
@@ -10537,8 +10689,8 @@
       },
       {
         "code": "000721",
-        "status": "active",
-        "drop_pct": -24.45
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002846",
@@ -10573,12 +10725,12 @@
       {
         "code": "603348",
         "status": "active",
-        "drop_pct": -5.92
+        "drop_pct": -6.45
       },
       {
         "code": "603352",
         "status": "active",
-        "drop_pct": -3.67
+        "drop_pct": -5.12
       },
       {
         "code": "603382",
@@ -10613,7 +10765,7 @@
       {
         "code": "300508",
         "status": "waiting",
-        "drop_pct": 13.19
+        "drop_pct": 21.0
       },
       {
         "code": "605287",
@@ -10628,7 +10780,7 @@
       {
         "code": "002131",
         "status": "active",
-        "drop_pct": -9.2
+        "drop_pct": -8.74
       },
       {
         "code": "301171",
@@ -10672,8 +10824,8 @@
       },
       {
         "code": "603009",
-        "status": "active",
-        "drop_pct": -1.43
+        "status": "waiting",
+        "drop_pct": 1.4
       },
       {
         "code": "300789",
@@ -10723,7 +10875,7 @@
       {
         "code": "002792",
         "status": "active",
-        "drop_pct": -26.03
+        "drop_pct": -24.95
       },
       {
         "code": "002075",
@@ -10788,7 +10940,7 @@
       {
         "code": "600892",
         "status": "active",
-        "drop_pct": -9.96
+        "drop_pct": -10.77
       },
       {
         "code": "603058",
@@ -10798,7 +10950,7 @@
       {
         "code": "301047",
         "status": "active",
-        "drop_pct": -1.62
+        "drop_pct": -1.51
       },
       {
         "code": "002289",
@@ -10807,8 +10959,8 @@
       },
       {
         "code": "002912",
-        "status": "active",
-        "drop_pct": -1.8
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "300620",
@@ -10868,7 +11020,7 @@
       {
         "code": "603826",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 1.56
       },
       {
         "code": "603004",
@@ -10913,7 +11065,7 @@
       {
         "code": "603626",
         "status": "active",
-        "drop_pct": -8.87
+        "drop_pct": -3.0
       },
       {
         "code": "601138",
@@ -10943,12 +11095,12 @@
       {
         "code": "002104",
         "status": "active",
-        "drop_pct": -7.3
+        "drop_pct": -4.84
       },
       {
         "code": "003040",
         "status": "waiting",
-        "drop_pct": 9.1
+        "drop_pct": 8.2
       },
       {
         "code": "600262",
@@ -10992,8 +11144,8 @@
       },
       {
         "code": "003029",
-        "status": "active",
-        "drop_pct": -0.3
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "300311",
@@ -11032,8 +11184,8 @@
       },
       {
         "code": "301080",
-        "status": "active",
-        "drop_pct": -0.08
+        "status": "waiting",
+        "drop_pct": 3.58
       },
       {
         "code": "600651",
@@ -11048,7 +11200,7 @@
       {
         "code": "688265",
         "status": "waiting",
-        "drop_pct": 0.53
+        "drop_pct": 6.2
       },
       {
         "code": "300986",
@@ -11058,7 +11210,7 @@
       {
         "code": "688137",
         "status": "active",
-        "drop_pct": -11.28
+        "drop_pct": -9.7
       },
       {
         "code": "300363",
@@ -11113,7 +11265,7 @@
       {
         "code": "603038",
         "status": "active",
-        "drop_pct": -16.54
+        "drop_pct": -14.55
       },
       {
         "code": "601886",
@@ -11123,7 +11275,7 @@
       {
         "code": "603711",
         "status": "active",
-        "drop_pct": -16.52
+        "drop_pct": -15.55
       },
       {
         "code": "002399",
@@ -11143,7 +11295,7 @@
       {
         "code": "002783",
         "status": "active",
-        "drop_pct": -10.86
+        "drop_pct": -9.12
       },
       {
         "code": "001222",
@@ -11162,8 +11314,8 @@
       },
       {
         "code": "002248",
-        "status": "active",
-        "drop_pct": -2.22
+        "status": "waiting",
+        "drop_pct": 2.41
       },
       {
         "code": "601199",
@@ -11228,12 +11380,12 @@
       {
         "code": "603887",
         "status": "active",
-        "drop_pct": -30.17
+        "drop_pct": -29.05
       },
       {
         "code": "603284",
         "status": "active",
-        "drop_pct": -2.01
+        "drop_pct": -7.76
       },
       {
         "code": "603179",
@@ -11243,7 +11395,7 @@
       {
         "code": "301550",
         "status": "active",
-        "drop_pct": -5.77
+        "drop_pct": -2.3
       },
       {
         "code": "301529",
@@ -11258,7 +11410,7 @@
       {
         "code": "002682",
         "status": "active",
-        "drop_pct": -19.76
+        "drop_pct": -17.59
       },
       {
         "code": "000410",
@@ -11278,7 +11430,7 @@
       {
         "code": "301602",
         "status": "active",
-        "drop_pct": -10.78
+        "drop_pct": -11.53
       },
       {
         "code": "002146",
@@ -11303,7 +11455,7 @@
       {
         "code": "002870",
         "status": "active",
-        "drop_pct": -12.96
+        "drop_pct": -12.32
       },
       {
         "code": "603289",
@@ -11313,7 +11465,7 @@
       {
         "code": "002005",
         "status": "active",
-        "drop_pct": -7.92
+        "drop_pct": -10.83
       },
       {
         "code": "603396",
@@ -11338,7 +11490,7 @@
       {
         "code": "002172",
         "status": "active",
-        "drop_pct": -17.6
+        "drop_pct": -16.1
       },
       {
         "code": "000715",
@@ -11397,8 +11549,8 @@
       },
       {
         "code": "601579",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "300404",
@@ -11438,7 +11590,7 @@
       {
         "code": "002724",
         "status": "active",
-        "drop_pct": -17.24
+        "drop_pct": -14.14
       },
       {
         "code": "600645",
@@ -11503,7 +11655,7 @@
       {
         "code": "603958",
         "status": "active",
-        "drop_pct": -3.29
+        "drop_pct": -3.52
       },
       {
         "code": "301127",
@@ -11533,7 +11685,7 @@
       {
         "code": "603395",
         "status": "waiting",
-        "drop_pct": 2.98
+        "drop_pct": 0.72
       },
       {
         "code": "000735",
@@ -11642,13 +11794,13 @@
       },
       {
         "code": "600371",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -0.17
       },
       {
         "code": "603708",
         "status": "active",
-        "drop_pct": -19.31
+        "drop_pct": -18.86
       },
       {
         "code": "301106",
@@ -11673,7 +11825,7 @@
       {
         "code": "605577",
         "status": "active",
-        "drop_pct": -13.0
+        "drop_pct": -12.36
       },
       {
         "code": "000852",
@@ -11723,7 +11875,7 @@
       {
         "code": "000678",
         "status": "active",
-        "drop_pct": -14.3
+        "drop_pct": -12.62
       },
       {
         "code": "603280",
@@ -11732,8 +11884,8 @@
       },
       {
         "code": "002553",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "000597",
@@ -11748,7 +11900,7 @@
       {
         "code": "603112",
         "status": "waiting",
-        "drop_pct": 0.31
+        "drop_pct": 10.32
       },
       {
         "code": "605333",
@@ -11772,8 +11924,8 @@
       },
       {
         "code": "002819",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "000998",
@@ -11853,7 +12005,7 @@
       {
         "code": "603113",
         "status": "active",
-        "drop_pct": -1.41
+        "drop_pct": -0.47
       },
       {
         "code": "000931",
@@ -11897,8 +12049,8 @@
       },
       {
         "code": "000590",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "688105",
@@ -12027,8 +12179,8 @@
       },
       {
         "code": "002017",
-        "status": "active",
-        "drop_pct": -2.25
+        "status": "waiting",
+        "drop_pct": 1.39
       },
       {
         "code": "300839",
@@ -12067,8 +12219,8 @@
       },
       {
         "code": "603200",
-        "status": "waiting",
-        "drop_pct": 2.47
+        "status": "active",
+        "drop_pct": -2.73
       },
       {
         "code": "301152",
@@ -12103,7 +12255,7 @@
       {
         "code": "000796",
         "status": "active",
-        "drop_pct": -22.74
+        "drop_pct": -19.07
       },
       {
         "code": "002949",
@@ -12133,7 +12285,7 @@
       {
         "code": "002855",
         "status": "active",
-        "drop_pct": -25.67
+        "drop_pct": -24.08
       },
       {
         "code": "300922",
@@ -12193,7 +12345,7 @@
       {
         "code": "600654",
         "status": "waiting",
-        "drop_pct": 2.09
+        "drop_pct": 2.44
       },
       {
         "code": "603900",
@@ -12278,7 +12430,7 @@
       {
         "code": "603029",
         "status": "active",
-        "drop_pct": -10.39
+        "drop_pct": -8.09
       },
       {
         "code": "000567",
@@ -12328,7 +12480,7 @@
       {
         "code": "002133",
         "status": "active",
-        "drop_pct": -27.8
+        "drop_pct": -28.88
       },
       {
         "code": "002098",
@@ -12358,12 +12510,12 @@
       {
         "code": "002909",
         "status": "active",
-        "drop_pct": -23.02
+        "drop_pct": -21.99
       },
       {
         "code": "002660",
         "status": "active",
-        "drop_pct": -23.32
+        "drop_pct": -21.2
       },
       {
         "code": "301218",
@@ -12383,7 +12535,7 @@
       {
         "code": "000635",
         "status": "active",
-        "drop_pct": -9.94
+        "drop_pct": -11.33
       },
       {
         "code": "605365",
@@ -12408,7 +12560,7 @@
       {
         "code": "603293",
         "status": "active",
-        "drop_pct": -22.41
+        "drop_pct": -20.67
       },
       {
         "code": "600792",
@@ -12453,7 +12605,7 @@
       {
         "code": "003039",
         "status": "active",
-        "drop_pct": -4.87
+        "drop_pct": -6.61
       },
       {
         "code": "603701",
@@ -12568,7 +12720,7 @@
       {
         "code": "002093",
         "status": "active",
-        "drop_pct": -15.82
+        "drop_pct": -13.94
       },
       {
         "code": "002095",
@@ -12603,7 +12755,7 @@
       {
         "code": "002383",
         "status": "active",
-        "drop_pct": -15.49
+        "drop_pct": -13.57
       },
       {
         "code": "688293",
@@ -12637,8 +12789,8 @@
       },
       {
         "code": "002519",
-        "status": "recommended",
-        "drop_pct": null
+        "status": "active",
+        "drop_pct": -5.3
       },
       {
         "code": "603136",
@@ -12652,8 +12804,8 @@
       },
       {
         "code": "688244",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "600697",
@@ -12687,13 +12839,13 @@
       },
       {
         "code": "002487",
-        "status": "waiting",
-        "drop_pct": 0.0
+        "status": "active",
+        "drop_pct": -0.65
       },
       {
         "code": "603266",
         "status": "active",
-        "drop_pct": -9.44
+        "drop_pct": -7.37
       },
       {
         "code": "600163",
@@ -12708,7 +12860,7 @@
       {
         "code": "002617",
         "status": "active",
-        "drop_pct": -7.37
+        "drop_pct": -9.65
       },
       {
         "code": "603230",
@@ -12718,7 +12870,7 @@
       {
         "code": "600135",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 6.44
       },
       {
         "code": "002780",
@@ -12942,8 +13094,8 @@
       },
       {
         "code": "000402",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002755",
@@ -12953,7 +13105,7 @@
       {
         "code": "001322",
         "status": "active",
-        "drop_pct": -10.25
+        "drop_pct": -10.76
       },
       {
         "code": "300324",
@@ -12963,7 +13115,7 @@
       {
         "code": "002238",
         "status": "active",
-        "drop_pct": -13.88
+        "drop_pct": -9.75
       },
       {
         "code": "688781",
@@ -12988,7 +13140,7 @@
       {
         "code": "688656",
         "status": "active",
-        "drop_pct": -7.69
+        "drop_pct": -7.15
       },
       {
         "code": "603937",
@@ -13008,7 +13160,7 @@
       {
         "code": "002633",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 2.45
       },
       {
         "code": "688337",
@@ -13063,7 +13215,7 @@
       {
         "code": "301311",
         "status": "waiting",
-        "drop_pct": 8.33
+        "drop_pct": 11.53
       },
       {
         "code": "002205",
@@ -13088,12 +13240,12 @@
       {
         "code": "002347",
         "status": "active",
-        "drop_pct": -11.15
+        "drop_pct": -10.19
       },
       {
         "code": "002480",
         "status": "active",
-        "drop_pct": -0.18
+        "drop_pct": -1.42
       },
       {
         "code": "001368",
@@ -13143,7 +13295,7 @@
       {
         "code": "002316",
         "status": "active",
-        "drop_pct": -21.8
+        "drop_pct": -18.96
       },
       {
         "code": "688806",
@@ -13183,7 +13335,7 @@
       {
         "code": "002565",
         "status": "active",
-        "drop_pct": -15.68
+        "drop_pct": -14.82
       },
       {
         "code": "601956",
@@ -13218,7 +13370,7 @@
       {
         "code": "002692",
         "status": "active",
-        "drop_pct": -22.3
+        "drop_pct": -18.71
       },
       {
         "code": "600478",
@@ -13243,7 +13395,7 @@
       {
         "code": "000546",
         "status": "active",
-        "drop_pct": -2.04
+        "drop_pct": -10.18
       },
       {
         "code": "600882",
@@ -13273,12 +13425,12 @@
       {
         "code": "002576",
         "status": "active",
-        "drop_pct": -12.0
+        "drop_pct": -11.45
       },
       {
         "code": "600560",
         "status": "active",
-        "drop_pct": -6.05
+        "drop_pct": -4.51
       },
       {
         "code": "301052",
@@ -13413,7 +13565,7 @@
       {
         "code": "002076",
         "status": "active",
-        "drop_pct": -15.18
+        "drop_pct": -13.39
       },
       {
         "code": "002535",
@@ -13468,7 +13620,7 @@
       {
         "code": "002368",
         "status": "waiting",
-        "drop_pct": 10.22
+        "drop_pct": 10.1
       },
       {
         "code": "600686",
@@ -13493,7 +13645,7 @@
       {
         "code": "301119",
         "status": "active",
-        "drop_pct": -8.19
+        "drop_pct": -4.94
       },
       {
         "code": "002835",
@@ -13543,7 +13695,7 @@
       {
         "code": "002086",
         "status": "active",
-        "drop_pct": -16.56
+        "drop_pct": -10.78
       },
       {
         "code": "301102",
@@ -13552,8 +13704,8 @@
       },
       {
         "code": "600271",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "301159",
@@ -13568,7 +13720,7 @@
       {
         "code": "000788",
         "status": "waiting",
-        "drop_pct": 2.34
+        "drop_pct": 3.9
       },
       {
         "code": "002307",
@@ -13578,7 +13730,7 @@
       {
         "code": "603028",
         "status": "active",
-        "drop_pct": -15.13
+        "drop_pct": -13.92
       },
       {
         "code": "603350",
@@ -13608,7 +13760,7 @@
       {
         "code": "002077",
         "status": "active",
-        "drop_pct": -12.86
+        "drop_pct": -12.01
       },
       {
         "code": "301660",
@@ -13628,7 +13780,7 @@
       {
         "code": "002026",
         "status": "active",
-        "drop_pct": -22.51
+        "drop_pct": -21.83
       },
       {
         "code": "688787",
@@ -13648,7 +13800,7 @@
       {
         "code": "000559",
         "status": "active",
-        "drop_pct": -8.52
+        "drop_pct": -4.3
       },
       {
         "code": "688071",
@@ -13663,7 +13815,7 @@
       {
         "code": "300307",
         "status": "active",
-        "drop_pct": -14.62
+        "drop_pct": -14.92
       },
       {
         "code": "002241",
@@ -13683,12 +13835,12 @@
       {
         "code": "603838",
         "status": "active",
-        "drop_pct": -22.71
+        "drop_pct": -23.72
       },
       {
         "code": "002439",
         "status": "waiting",
-        "drop_pct": 1.09
+        "drop_pct": 0.0
       },
       {
         "code": "688686",
@@ -13748,7 +13900,7 @@
       {
         "code": "000058",
         "status": "waiting",
-        "drop_pct": 1.78
+        "drop_pct": 2.26
       },
       {
         "code": "002187",
@@ -13768,7 +13920,7 @@
       {
         "code": "000888",
         "status": "waiting",
-        "drop_pct": 29.1
+        "drop_pct": 0.0
       },
       {
         "code": "300504",
@@ -13803,7 +13955,7 @@
       {
         "code": "301261",
         "status": "waiting",
-        "drop_pct": 3.48
+        "drop_pct": 5.05
       },
       {
         "code": "603219",
@@ -13888,7 +14040,7 @@
       {
         "code": "000525",
         "status": "active",
-        "drop_pct": -8.09
+        "drop_pct": -9.74
       },
       {
         "code": "301187",
@@ -14013,7 +14165,7 @@
       {
         "code": "603755",
         "status": "active",
-        "drop_pct": -4.23
+        "drop_pct": -4.55
       },
       {
         "code": "300182",
@@ -14058,7 +14210,7 @@
       {
         "code": "603777",
         "status": "active",
-        "drop_pct": -9.99
+        "drop_pct": -12.96
       },
       {
         "code": "002529",
@@ -14103,7 +14255,7 @@
       {
         "code": "002506",
         "status": "active",
-        "drop_pct": -15.43
+        "drop_pct": -17.9
       },
       {
         "code": "688429",
@@ -14113,7 +14265,7 @@
       {
         "code": "603098",
         "status": "waiting",
-        "drop_pct": 8.95
+        "drop_pct": 7.87
       },
       {
         "code": "300493",
@@ -14178,7 +14330,7 @@
       {
         "code": "001308",
         "status": "active",
-        "drop_pct": -13.39
+        "drop_pct": -12.97
       },
       {
         "code": "300237",
@@ -14262,8 +14414,8 @@
       },
       {
         "code": "002593",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "002278",
@@ -14298,7 +14450,7 @@
       {
         "code": "300473",
         "status": "active",
-        "drop_pct": -6.66
+        "drop_pct": -1.84
       },
       {
         "code": "688135",
@@ -14323,7 +14475,7 @@
       {
         "code": "600467",
         "status": "active",
-        "drop_pct": -20.41
+        "drop_pct": -18.93
       },
       {
         "code": "600977",
@@ -14338,7 +14490,7 @@
       {
         "code": "002959",
         "status": "active",
-        "drop_pct": -10.3
+        "drop_pct": -9.93
       },
       {
         "code": "300824",
@@ -14357,13 +14509,13 @@
       },
       {
         "code": "301288",
-        "status": "expired",
-        "drop_pct": null
+        "status": "waiting",
+        "drop_pct": 0.0
       },
       {
         "code": "301391",
         "status": "active",
-        "drop_pct": -26.19
+        "drop_pct": -21.77
       },
       {
         "code": "603030",
@@ -14378,7 +14530,7 @@
       {
         "code": "600839",
         "status": "active",
-        "drop_pct": -34.19
+        "drop_pct": -32.91
       },
       {
         "code": "300991",
@@ -14447,8 +14599,8 @@
       },
       {
         "code": "002872",
-        "status": "waiting",
-        "drop_pct": 2.94
+        "status": "active",
+        "drop_pct": -3.71
       },
       {
         "code": "301189",
@@ -14483,7 +14635,7 @@
       {
         "code": "603069",
         "status": "active",
-        "drop_pct": -22.06
+        "drop_pct": -20.87
       },
       {
         "code": "301089",
@@ -14493,7 +14645,7 @@
       {
         "code": "300086",
         "status": "active",
-        "drop_pct": -17.82
+        "drop_pct": -17.27
       },
       {
         "code": "301066",
@@ -14503,7 +14655,7 @@
       {
         "code": "002069",
         "status": "active",
-        "drop_pct": -15.78
+        "drop_pct": -15.24
       },
       {
         "code": "600628",
@@ -14523,37 +14675,37 @@
       {
         "code": "000544",
         "status": "active",
-        "drop_pct": -15.84
+        "drop_pct": -16.33
       },
       {
         "code": "603080",
-        "status": "active",
-        "drop_pct": -5.82
+        "status": "waiting",
+        "drop_pct": 1.98
       },
       {
         "code": "300921",
         "status": "waiting",
-        "drop_pct": 5.6
+        "drop_pct": 10.15
       },
       {
         "code": "600728",
         "status": "active",
-        "drop_pct": -9.4
+        "drop_pct": -7.26
       },
       {
         "code": "300366",
         "status": "active",
-        "drop_pct": -42.27
+        "drop_pct": -39.61
       },
       {
         "code": "688030",
         "status": "waiting",
-        "drop_pct": 2.94
+        "drop_pct": 9.31
       },
       {
         "code": "603583",
         "status": "active",
-        "drop_pct": -9.92
+        "drop_pct": -8.81
       },
       {
         "code": "603595",
@@ -14563,27 +14715,27 @@
       {
         "code": "000860",
         "status": "active",
-        "drop_pct": -14.32
+        "drop_pct": -15.07
       },
       {
         "code": "300541",
         "status": "active",
-        "drop_pct": -18.08
+        "drop_pct": -14.02
       },
       {
         "code": "002331",
         "status": "active",
-        "drop_pct": -16.69
+        "drop_pct": -14.03
       },
       {
         "code": "002065",
         "status": "active",
-        "drop_pct": -19.24
+        "drop_pct": -17.21
       },
       {
         "code": "688636",
         "status": "active",
-        "drop_pct": -20.85
+        "drop_pct": -15.0
       },
       {
         "code": "002096",
@@ -14593,117 +14745,117 @@
       {
         "code": "301212",
         "status": "active",
-        "drop_pct": -18.51
+        "drop_pct": -17.98
       },
       {
         "code": "300641",
         "status": "active",
-        "drop_pct": -14.08
+        "drop_pct": -14.75
       },
       {
         "code": "600212",
         "status": "active",
-        "drop_pct": -19.29
+        "drop_pct": -18.82
       },
       {
         "code": "603227",
         "status": "active",
-        "drop_pct": -10.1
+        "drop_pct": -9.68
       },
       {
         "code": "003042",
         "status": "active",
-        "drop_pct": -15.93
+        "drop_pct": -15.77
       },
       {
         "code": "600328",
         "status": "active",
-        "drop_pct": -10.0
+        "drop_pct": -10.56
       },
       {
         "code": "301518",
         "status": "active",
-        "drop_pct": -21.48
+        "drop_pct": -22.37
       },
       {
         "code": "003017",
         "status": "active",
-        "drop_pct": -12.56
+        "drop_pct": -11.87
       },
       {
         "code": "002809",
         "status": "active",
-        "drop_pct": -18.52
+        "drop_pct": -15.6
       },
       {
         "code": "003002",
         "status": "active",
-        "drop_pct": -23.36
+        "drop_pct": -22.72
       },
       {
         "code": "001255",
         "status": "active",
-        "drop_pct": -23.91
+        "drop_pct": -22.85
       },
       {
         "code": "301208",
         "status": "active",
-        "drop_pct": -18.28
+        "drop_pct": -13.42
       },
       {
         "code": "688489",
-        "status": "active",
-        "drop_pct": -2.87
+        "status": "waiting",
+        "drop_pct": 5.38
       },
       {
         "code": "300520",
         "status": "active",
-        "drop_pct": -16.48
+        "drop_pct": -13.03
       },
       {
         "code": "002054",
         "status": "active",
-        "drop_pct": -10.83
+        "drop_pct": -10.09
       },
       {
         "code": "600810",
-        "status": "waiting",
-        "drop_pct": 3.61
+        "status": "active",
+        "drop_pct": -2.0
       },
       {
         "code": "301153",
-        "status": "active",
-        "drop_pct": -12.36
+        "status": "recommended",
+        "drop_pct": null
       },
       {
         "code": "688651",
         "status": "waiting",
-        "drop_pct": 22.6
+        "drop_pct": 0.0
       },
       {
         "code": "688027",
         "status": "active",
-        "drop_pct": -9.8
+        "drop_pct": -7.75
       },
       {
         "code": "600571",
         "status": "active",
-        "drop_pct": -5.44
+        "drop_pct": -3.15
       },
       {
         "code": "688081",
         "status": "active",
-        "drop_pct": -27.76
+        "drop_pct": -23.51
       },
       {
         "code": "688709",
         "status": "active",
-        "drop_pct": -24.96
+        "drop_pct": -22.58
       },
       {
         "code": "300278",
         "status": "active",
-        "drop_pct": -9.69
+        "drop_pct": -6.3
       },
       {
         "code": "601777",
@@ -14713,187 +14865,187 @@
       {
         "code": "601908",
         "status": "active",
-        "drop_pct": -8.0
+        "drop_pct": -12.36
       },
       {
         "code": "002641",
         "status": "active",
-        "drop_pct": -13.6
+        "drop_pct": -13.88
       },
       {
         "code": "300638",
         "status": "active",
-        "drop_pct": -19.01
+        "drop_pct": -18.12
       },
       {
         "code": "002968",
         "status": "active",
-        "drop_pct": -12.32
+        "drop_pct": -10.36
       },
       {
         "code": "301210",
         "status": "active",
-        "drop_pct": -15.02
+        "drop_pct": -13.64
       },
       {
         "code": "600444",
         "status": "waiting",
-        "drop_pct": 0.44
+        "drop_pct": 0.0
       },
       {
         "code": "600381",
         "status": "active",
-        "drop_pct": -8.17
+        "drop_pct": -7.44
       },
       {
         "code": "600201",
         "status": "waiting",
-        "drop_pct": 3.48
+        "drop_pct": 2.51
       },
       {
         "code": "002163",
         "status": "active",
-        "drop_pct": -20.44
+        "drop_pct": -18.07
       },
       {
         "code": "300078",
         "status": "active",
-        "drop_pct": -18.98
+        "drop_pct": -17.52
       },
       {
         "code": "002320",
         "status": "active",
-        "drop_pct": -10.72
+        "drop_pct": -10.54
       },
       {
         "code": "603307",
         "status": "active",
-        "drop_pct": -9.96
+        "drop_pct": -6.3
       },
       {
         "code": "002609",
         "status": "active",
-        "drop_pct": -7.8
+        "drop_pct": -7.56
       },
       {
         "code": "300056",
         "status": "active",
-        "drop_pct": -42.83
+        "drop_pct": -45.39
       },
       {
         "code": "601360",
         "status": "waiting",
-        "drop_pct": 7.42
+        "drop_pct": 14.38
       },
       {
         "code": "600650",
         "status": "active",
-        "drop_pct": -7.7
+        "drop_pct": -7.8
       },
       {
         "code": "688023",
         "status": "waiting",
-        "drop_pct": 5.01
+        "drop_pct": 13.8
       },
       {
         "code": "300674",
         "status": "waiting",
-        "drop_pct": 5.48
+        "drop_pct": 5.79
       },
       {
         "code": "688225",
         "status": "waiting",
-        "drop_pct": 2.46
+        "drop_pct": 8.34
       },
       {
         "code": "001325",
         "status": "waiting",
-        "drop_pct": 4.41
+        "drop_pct": 3.47
       },
       {
         "code": "600165",
         "status": "waiting",
-        "drop_pct": 1.15
+        "drop_pct": 1.54
       },
       {
         "code": "603712",
         "status": "active",
-        "drop_pct": -3.69
+        "drop_pct": -1.95
       },
       {
         "code": "688131",
         "status": "active",
-        "drop_pct": -5.62
+        "drop_pct": -5.16
       },
       {
         "code": "300229",
         "status": "active",
-        "drop_pct": -6.9
+        "drop_pct": -3.96
       },
       {
         "code": "002139",
         "status": "waiting",
-        "drop_pct": 4.28
+        "drop_pct": 9.07
       },
       {
         "code": "002530",
         "status": "waiting",
-        "drop_pct": 10.46
+        "drop_pct": 12.41
       },
       {
         "code": "001220",
         "status": "active",
-        "drop_pct": -8.72
+        "drop_pct": -10.25
       },
       {
         "code": "300465",
         "status": "active",
-        "drop_pct": -6.1
+        "drop_pct": -0.25
       },
       {
         "code": "002482",
         "status": "waiting",
-        "drop_pct": 6.54
+        "drop_pct": 7.48
       },
       {
         "code": "301268",
         "status": "active",
-        "drop_pct": -7.07
+        "drop_pct": -7.16
       },
       {
         "code": "002101",
         "status": "active",
-        "drop_pct": -2.91
+        "drop_pct": -7.13
       },
       {
         "code": "000985",
         "status": "active",
-        "drop_pct": -9.97
+        "drop_pct": -15.9
       },
       {
         "code": "002662",
         "status": "active",
-        "drop_pct": -3.61
+        "drop_pct": -7.94
       },
       {
         "code": "002406",
         "status": "active",
-        "drop_pct": -9.99
+        "drop_pct": -8.3
       },
       {
         "code": "301655",
         "status": "active",
-        "drop_pct": -6.78
+        "drop_pct": -9.12
       },
       {
         "code": "002191",
         "status": "active",
-        "drop_pct": -7.48
+        "drop_pct": -12.47
       },
       {
         "code": "003012",
         "status": "active",
-        "drop_pct": -3.82
+        "drop_pct": -4.46
       },
       {
         "code": "000837",
@@ -14902,18 +15054,18 @@
       },
       {
         "code": "301160",
-        "status": "active",
-        "drop_pct": -4.17
+        "status": "waiting",
+        "drop_pct": 3.19
       },
       {
         "code": "300340",
         "status": "waiting",
-        "drop_pct": 7.67
+        "drop_pct": 4.75
       },
       {
         "code": "301053",
         "status": "waiting",
-        "drop_pct": 0.0
+        "drop_pct": 7.46
       },
       {
         "code": "003016",
@@ -14923,13 +15075,38 @@
       {
         "code": "002785",
         "status": "waiting",
+        "drop_pct": 0.07
+      },
+      {
+        "code": "688561",
+        "status": "waiting",
+        "drop_pct": 0.0
+      },
+      {
+        "code": "600706",
+        "status": "waiting",
+        "drop_pct": 0.0
+      },
+      {
+        "code": "688060",
+        "status": "waiting",
+        "drop_pct": 0.0
+      },
+      {
+        "code": "003023",
+        "status": "waiting",
+        "drop_pct": 0.0
+      },
+      {
+        "code": "300521",
+        "status": "waiting",
         "drop_pct": 0.0
       }
     ],
     "source": "daily_screening_pipeline",
     "mode": "added_date_cumulative",
     "generated_at": "2026-12-29",
-    "history_available": 1045,
+    "history_available": 840,
     "quote_available": true
   },
   "errors": []
