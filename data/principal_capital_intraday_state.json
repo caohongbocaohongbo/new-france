@@ -14,20 +14,20 @@
       "session": "am",
       "selected_snapshot_id": "8da70f62ce0443b6a4e33ba18f3e292b",
       "finalizer_due_at": "2026-12-30T11:35:00+08:00",
-      "queued_at": "2026-12-30T11:30:56.196492+08:00",
-      "started_at": "2026-12-30T11:30:56.196492+08:00",
+      "queued_at": "2026-12-30T12:56:16.023368+08:00",
+      "started_at": "2026-12-30T12:56:16.023368+08:00",
       "completed_at": null,
       "attempt_count": 0,
-      "dispatch_count": 1,
+      "dispatch_count": 2,
       "max_attempts": 3,
-      "next_retry_at": "2026-12-30T11:31:56.196492+08:00",
+      "next_retry_at": "2026-12-30T12:57:16.023368+08:00",
       "last_error_code": "SNAPSHOT_NOT_READY",
       "last_error_message": "SNAPSHOT_NOT_READY",
-      "last_error_at": "2026-12-30T11:30:56.196492+08:00",
+      "last_error_at": "2026-12-30T12:56:16.023368+08:00",
       "skip_reason": null,
-      "trigger_source": "scheduler",
-      "worker_id": "52654351329:1:scan",
-      "run_id": "51b43a8304534d46bd6cb0dff061f48c",
+      "trigger_source": "reconciler",
+      "worker_id": "52682627802:1:scan",
+      "run_id": "cf95d7a2fd7c4115abde649437eaa66f",
       "history": [
         {
           "from": "not_attempted",
@@ -51,6 +51,30 @@
           "at": "2026-12-30T11:30:56.196492+08:00",
           "reason": "SNAPSHOT_NOT_READY",
           "worker_id": "52654351329:1:scan",
+          "error": "SNAPSHOT_NOT_READY"
+        },
+        {
+          "from": "retry_wait",
+          "to": "queued",
+          "at": "2026-12-30T12:56:16.023368+08:00",
+          "reason": "reconciler",
+          "worker_id": null,
+          "error": null
+        },
+        {
+          "from": "queued",
+          "to": "running",
+          "at": "2026-12-30T12:56:16.023368+08:00",
+          "reason": null,
+          "worker_id": "52682627802:1:scan",
+          "error": null
+        },
+        {
+          "from": "running",
+          "to": "retry_wait",
+          "at": "2026-12-30T12:56:16.023368+08:00",
+          "reason": "SNAPSHOT_NOT_READY",
+          "worker_id": "52682627802:1:scan",
           "error": "SNAPSHOT_NOT_READY"
         }
       ],
